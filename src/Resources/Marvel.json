@@ -1,0 +1,816 @@
+[
+    {
+        "name" : "Avengers",
+        "members" : { 
+            "confirmed" : [
+                {
+                    "name" : "Thor",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO6sUV1hK9U5d4E3tAxYr4JIexCG0eef6Cj_TacZo6tOL7sF7PVpd9Wzp2&s=10",
+                    "info" : {
+                        "alias" : "Thor Odinson",
+                     
+                        "powers" : ["Stormbreaker", "god of Lightning", "Mjonir", "Odinforce", "Bifrost"],
+                        "movies/tv" : ["Thor", "Avengers", "Thor the Dark World", "Avengers Age of Ultron", "Thor Ragnarok", "Avengers Infinity War", "Avengers Endgame", "Thor Love and Thunder", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Captain America",
+                    "image" : "https://cdn.marvel.com/content/2x/captainamerica.webp",
+                    "info" : {    
+                        "alias" : "Sam Wilson",
+                      
+                        "powers" : ["Vibranium Wings", "Vibranium Shield", "Redwing", "Martial Artist"],
+                        "movies/tv" : ["Captain America The Winter Soldier", "Avengers Age of Ultron", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "Falcon and Winter Solider", "Captain America Brave New World", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Falcon",
+                    "image" : "https://i.redd.it/8fl4zx3nrcxc1.jpeg",
+                    "info" : {
+                        "alias": "Joaquin Torres",
+                    
+                        "powers" : ["Falcon wings", "projectiles", "Flight", "Acceleration", "Hacker"],
+                        "movies/tv" : ["Falcon and Winter Solider", "Captain America Brave New World", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Ant-Man",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/46/Ant-Man_Infobox.png/revision/latest/thumbnail/width/360/height/450?cb=20261121005828",
+                    "info" : {
+                        "alias" : "Scott Lang",
+                       
+                        "powers" : ["Shrinking/Growing", "Pym Particles", "Communicating with Ants", "Strength when Shrunken"],
+                        "movies/tv" : ["Ant-Man", "Captain America Civil War", "Ant-Man and the Wasp", "Avengers Endgame", "Ant-Man and the Wasp Quantamania", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name": "Steve Rogers",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOu1aZolP0lKqFmRpd9q_fHcNy4deiNVoLaEGbeNf5GcQjpUuoQEysmNE&s=10",
+                    "info" : {
+                        "alias" : null,
+                        
+                        "powers" : ["Super Soldier Serum", "Mjonir"],
+                        "movies/tv" : ["Captain America", "Avengers", "Captain America The Winter Soldier", "Avengers Age of Ultron", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name": "Shang-Chi",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRggfTV2jz5llyxcTDZRKxvFBsYQlo47mbyXhSAb5FOlyJoIcYYbHoukiM&s=10",
+                    "info" : {
+                        "alias" : null,  
+                        "powers" : ["Martial Artist", "Ten Rings", "Ta Lo secret arts"],
+                        "movies/tv" : ["Shang-Chi", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Scarlet Witch",
+                    "image" : "https://i.pinimg.com/736x/89/11/00/891100ac54fb43afd608ea644eeabf93.jpg",
+                    "info" : {
+                        "alias" : "Wanda Maximoff",
+                     
+                        "powers" : ["Chaos Magic", "Reality Altercation", "Mind Control", "Possession", "Dark Hold Magic/Corruption"],
+                        "movies/tv" : ["Avengers Age of Ultron", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "WandaVision", "Doctor Strange and the Multiverse of Madness", "VisionQuest", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Hulk",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkdkirLNVuBplSUgaIamoNsMidCVd-1nbF1-FG0FIYR8CcgaaR5vxpCV4&s=10",
+                    "info" : {
+                        "alias" : "Bruce Banner",
+                      
+                        "powers" : ["Gamma Radiation", "Monster", "Strength", "Muscle Growth", "Durable", "Rampage"],
+                        "movies/tv" : ["Incredible Hulk", "Avengers", "Avengers Age of Ultron", "Thor Ragnarok", "Avengers Infinity War", "Avengers Endgame", "Shang-Chi" ,"She-Hulk", "Spider-Man Brand New Day", "Avengers Doomsday"]
+                    }
+                }
+            ],
+            "unconfirmed" : [          
+                {
+                    "name" : "Hawkeye",
+                    "image" : "https://i.ebayimg.com/images/g/6yYAAeSw--VperjW/s-l1200.jpg",
+                    "info" : {
+                        "alias" : "Clint Barton",
+                      
+                        "powers" : ["S.H.I.E.L.D Training", "Marksmen", "Archer", "Martial Artist"],
+                        "movies/tv" : ["Thor", "Avengers", "Avengers Age of Ultron", "Captain America Civil War", "Avengers Endgame", "Hawkeye"]
+                    }
+                },
+                {
+                    "name" : "Captain Marvel",
+                    "image" : "https://cdn.marvel.com/content/2x/captain_marvel_2.webp",
+                    "info" : {
+                        "alias" : "Carol Danvers",
+                       
+                        "powers" : ["Energy Absorbtion", "Photon Blasts", "Flight", "Strength", "Pilot"],
+                        "movies/tv" : ["Captian Marvel", "Avengers Endgame", "Shang-Chi", "Ms. Marvel", "The Marvels"]
+                    }
+                },
+                {
+                    "name" : "Spectrum",
+                    "image" : "https://i.ebayimg.com/images/g/w6sAAOSw1ohlLtsJ/s-l1200.jpg",
+                    "info": {
+                        "alias" : "Monica Rambeau",
+                       
+                        "powers" : ["Electromagnetic Shifting", "Energy Senting", "Light Blasts", "Invisibility", "Phasing"],
+                        "movies/tv" : ["WandaVision", "The Marvels"]
+                    }
+                },
+                {
+                    "name" : "Katy",
+                    "image" : "https://i5.walmartimages.com/seo/Marvel-Shang-Chi-and-the-Legend-of-the-Ten-Rings-Katy-One-Sheet-Wall-Poster-22-375-x-34_b3acf48a-06b4-4ee8-b54e-95dff3cca173.a0b927084b85a9e801c662fa69c54d71.jpeg",
+                    "info" : {
+                        "alias" : "Katy Chen",
+                     
+                        "powers" : ["Archer", "Ta Lo Arrows", "Dragon Scale Armor"],
+                        "movies/tv" : ["Shang-Chi"]
+                    }
+                },
+                {
+                    "name" : "Doctor Strange",
+                    "image" : "https://m.media-amazon.com/images/I/81bgetJsTKL._AC_UF894,1000_QL80_.jpg",
+                    "info" : {
+                        "alias" : "Stephen Strange",
+                       
+                        "powers" : ["Magic via teachigns from Kamataj"],
+                        "movies/tv" : ["Doctor Strange", "Thor Ragnarok", "Avengers Infinity War", "Avengers Endgame", "Spider-Man No Way Home" ,"Doctor Strange and the Multiverse of Madness"]
+                    }
+                },
+                {
+                    "name" : "Wong",
+                    "image" : "https://static.wikia.nocookie.net/marvelmovies/images/5/5c/She_Hulk_Attorney_At_Law_Character_Posters_06.jpg/revision/latest/thumbnail/width/360/height/360?cb=20220902181217",
+                    "info": {
+                        "alias" : "Wong",
+                       
+                        "powers" : ["Magic via teachigns from Kamataj", "Sorcerer Supreme"],
+                        "movies/tv" : ["Doctor Strange", "Avengers Infinity War", "Avengers Endgame", "Shang-Chi", "Spider-Man No Way Home", "Doctor Strange and the Multiverse of Madness", "She-Hulk", "Spider-Man Brand New Day"]
+                    }
+                },
+                {
+                    "name" : "Spider-Man",
+                    "image" : "https://cdn.marvel.com/content/2x/smbnd_online_1400x2100_reflection_03.webp",
+                    "info" : {
+                        "alias" : "Peter Parker",
+                       
+                        "powers" : ["Spider Sense", "Webbing", "Sticky Hands", "Speed", "Strength", "Resistent to Mind Controll/Possession"],
+                        "movies/tv" : ["Captain America Civil War", "Spider-Man Homecoming", "Avengers Infinity War", "Avengers Endgame", "Spider-Man Far From Home", "Spider-Man No Way Home", "Spider-Man Brand New Day"]
+                    }
+                    
+                },
+                {
+                    "name" : "Vision",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6e/Vision_Infobox.jpg/revision/latest?cb=20261114045025",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Phasing via altering density", "flight", "projectile/laser from gem in head", "strength", "technopath"],
+                        "movies/tv" : ["Avengers Age of Ultron", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "WandaVision", "VisionQuest"]
+                    }
+                },
+                {
+                    "name" : "Wasp",
+                    "image" : "https://lumiere-a.akamaihd.net/v1/images/cb_character_online_ooh_1-sht_wasp_v2_lg-750x1111_8f69b6ed.jpeg",
+                    "info" : {
+                        "alias" : "Hope Pym",
+                        "powers" : ["Pym Particles", "Wings", "Stingers", "Shrinking/Growing"],
+                        "movies/tv" : ["Ant-Man", "Ant-Man and the Wasp", "Avengers Endgame", "Ant-Man and the Wasp Quantamania"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "New Avengers",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" : "Black Widow",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9Rq6Zv8CcodXWYYxKhSZ2P5mENG0BTIc2tvI0o0uy9KdwcjydJD_vVYAc&s=10",
+                    "info" : {
+                        "alias" : "Yelena Belova",
+                        "powers" : ["Widow Sting", "Red Room training", "Acrobatics", "Resistant to Mind Control", "Espionage", "Tactician"],
+                        "movies/tv": ["Black Widow", "Hawkeye", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Red Gaurdian",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/a0/Red_Guardian_Infobox.jpg/revision/latest?cb=20261120141144",
+                    "info" : {
+                        "alias" : "Alexi Shostakov",
+                        "powers" : ["Super Solider", "Soviet Shield", "Espionage"],
+                        "movies/tv" : ["Black Widow", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "White Wolf/Winter Solider",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2CSNZk2OsotGppbF5fqund6e7V-PvA5NBAc0T7IWfnFVRVsPST3tbMU&s=10",
+                    "info" : {
+                        "alias" : "Bucky Barnes",
+                       
+                        "powers" : ["Vibranium Arm", "Marksmen", "Super Solider"],
+                        "movies/tv" : ["Captain America", "Captain America The Winter Soldier", "Captain America Civil War", "Black Panther", "Avengers Infinity War", "Avengers Endgame", "Falcon and Winter Solider", "Captain America Brave New World", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "US Agent",
+                    "image" : "https://static.wikia.nocookie.net/p__/images/6/6f/Thunderbolts_2025_poster_textless_09_by_mintmovi3_djpdbax-fullview.jpg/revision/latest/scale-to-width-down/1200?cb=20250801193012&path-prefix=protagonist",
+                    "info" : {
+                        "alias" : "John Walker",
+                        "powers" : ["Super Soldier Serum", "Taco Shield", "Marksmen", "Army Training"],
+                        "movies/tv" : ["Falcon and Winter Solider", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Ghost",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4f/Ghost_Infobox.jpg/revision/latest?cb=20260313234608",
+                    "info" : {
+                        "alias" : "Ava Starr",
+                        "powers" : ["Phasing", "Invisibility", "S.H.I.E.L.D Training"],
+                        "movies/tv" : ["Ant-Man and the Wasp", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Sentry",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5gbTPpeqJQXnd0hpbgiOXAL1YMpwbxolBi9nnz-U1TW4q_SK4kMYxRTU&s=10",
+                    "info" : {
+                        "alias" : "Robert /'Bob/' Renolds",
+                        "powers" : ["Strength", "Flight", "Telekenisis", "The Void", "Energy Manipulation", "Indestructible", "Mentally Unstable"],
+                        "movies/tv" : ["Thunderbolts: The New Avengers", "Avengers Doomsday"]
+                    }
+                }
+            ],
+            "unconfirmed" : [
+                {
+                    "name" : "Valentina Allegra De Fontaine",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/25/Valentina_Allegra_de_Fontaine_Infobox.png/revision/latest/thumbnail/width/360/height/360?cb=20250828180751",
+                    "info" :{
+                        "alias" : null,
+                        "powers" : ["O.X.E Chairwomen", "Director of CIA", "Manipulator"],
+                        "movies/tv" : ["Black Widow", "Falcon and Winter Solider", "Black Panther Wakanda Forever", "Thunderbolts: The New Avengers"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "Fantastic Four",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" : "Mr. Fantastic",
+                    "image" : "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/reed-richards-the-fantastic-four-and-thor-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
+                    "info" : {
+                        "alias" : "Reed Richards",
+                        "powers" : ["Super Intelligence", "Elasticity", "Strechy", "Durable", "Flexible", "Leader"],
+                        "movies/tv" : ["Doctor Strange and the Multiverse of Madness", "Fantastic Four First Steps", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "The Invisible Woman",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR61y82JRrucnWMf4oElh-6b7c0HKvRZe0FrdRwvWh9AQFqDV3PFdbLNnY&s=10",
+                    "info" : {
+                        "alias" : "Sue Storm",
+                        "powers" : ["Invisibility", "Barrier Creation", "Force Fields", "Force Field Telekinesis", "Intelligence"],
+                        "movies/tv" : ["Fantastic Four First Steps", "Avengers Doomsday"]
+                    
+                    }
+                }, 
+                {
+                    "name" : "The Human Torch",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b8/Human_Torch_Infobox.png/revision/latest?cb=20261202224641",
+                    "info" : {
+                        "alias" : "Johnny Storm",
+                        "powers" : ["Flame Manipulation", "Flight", "Flame Blasts", "Pilot"],
+                        "movies/tv" : ["Deadpool and Wolverine", "Fantastic Four First Steps", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "The Thing",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2a/Thing_Infobox.png/revision/latest?cb=20250716011850",
+                    "info" : {
+                        "alias" : "Ben Grimm", 
+                        "powers" : ["Super Strength", "Durable", "Under Water Breathing"],
+                        "movies/tv" : ["Fantastic Four First Steps", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Franklin Richards",
+                    "image" : "https://preview.redd.it/will-franklin-richards-be-a-mutant-in-mcu-v0-5rgghfkz0qjg1.jpeg?auto=webp&s=ab97a50b60e60e8be47c1e77fc74343db5e28238",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Reality Altercation", "Power Cosmic"],
+                        "movies/tv" : ["Fantastic Four First Steps", "Avengers Doomsday"]
+                    }
+                }
+            ],
+            "unconfirmed" : null
+        }
+    },
+    {
+        "name" : "X-Men",
+        "members" : {
+            "confirmed": [
+                {
+                    "name" : "Professor X",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Professor_X_-_Earth-10005_Infobox.png/revision/latest?cb=20261121013545",
+                    "info" : {
+                        "alias" : "Charles Xavier",
+                        "powers" : ["Telepath", "Mind Reading"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand","X-Men Origins Wolverine", "X-Men First Class", "The Wolverine" ,"X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "Logan" ,"Doctor Strange and the Multiverse of Madness", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Magneto",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/41/Magneto_Infobox.png/revision/latest?cb=20261121012655",
+                    "info" : {
+                        "alias" : "Erik Lehnsherr",
+                      
+                        "powers" : ["Magnetokinesis", "Electromagnetic Control", "Flight"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "The Wolverine", "X-Men Days of Future Past", "X-Men First Class", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Cyclops",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSua8PDuTpCPy6HNlZS23bOkXBXjoz_mIxALRh-DSuZTw&s=10",
+                    "info" : {
+                        "alias" : "Scott Summers",
+                       
+                        "powers" : ["Eye Blasts that shoot radiation from the Punch Dimension"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Origins Wolverine", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Beast",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/86/Beast_Infobox.png/revision/latest/thumbnail/width/360/height/360?cb=20261205161823",
+                    "info" : {
+                        "alias" : "Hank McCoy",
+                        
+                        "powers": ["Intelligence", "Strength", "Claws"],
+                        "movies/tv" : ["X-Men The Last Stand", "X-Men First Class", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "The Marvels", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Nightcrawler",
+                    "image" : "https://static.wikia.nocookie.net/p__/images/f/f6/NightcrawlerDoomsday.jpg/revision/latest?cb=20261118213704&path-prefix=protagonist",
+                    "info" : {
+                        "alias" : "Kurt Wagner",
+                        
+                        "powers" : ["Demonic Appearance", "Tail", "Swordsman", "Teleportation"],
+                        "movies/tv" : ["X2", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Mystique",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f8/Mystique_Infobox.jpeg/revision/latest?cb=20261121012137",
+                    "info" : {
+                        "alias" : "Raven Darkhölme",
+                        
+                        "powers" : ["Shapshifting", "Espionage"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men First Class", "X-Men Days of Future Past", "X-Men Apocalypse" ,"X-Men Dark Phoenix", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Gambit",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ab/Gambit_Infobox.png/revision/latest?cb=20261125120812",
+                    "info" : {
+                        "alias" : "Remy LeBeau",
+                        
+                        "powers" : ["Kinetic Energy Manipulation", "Exploading Cards", "Bo Staff Proficient", "Thief"],
+                        "movies/tv" : ["X-Men Origins Wolverine","Deadpool and Wolverine", "Avengers Doomsday"]
+                    }
+                }
+        
+            ],
+            "unconfirmed" : [
+                {
+                    "name" : "Phoenix",
+                    "image" : "https://static.wikia.nocookie.net/heroes-and-villain/images/6/6a/Jean_Grey_present.png/revision/latest?cb=20260818030533",
+                    "info" : {
+                        "alias" : "Jean Grey",
+                        "powers" : ["Phoenix Force", "Telekenisis", "Telepath"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix"]
+                    }
+                },
+                {
+                    "name" : "Storm",
+                    "image" : "https://preview.redd.it/storm-v0-seviki0mm47e1.jpeg?auto=webp&s=8c7c7fc71947f750122073a0868cc0d0308e4d57",
+                    "info" : {
+                        "alias" : "Ororo Munroe",
+                        "powers" : ["Weather Manipulation", "Atmosphere Control", "Flight", "Empathy"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Iceman",
+                    "image" : "https://i.ytimg.com/vi/kGNEdsWY00s/sddefault.jpg",
+                    "info" : {
+                        "alias" : "Bobby Drake",
+                        "powers" : ["Cyrokinesis", "Thermokinesis", "Ice Form", "Ice Constructs", "Regeneration"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Angel",
+                    "image" : "https://static.wikia.nocookie.net/marvelmovies/images/0/03/AngelPromo2-X3.jpg/revision/latest?cb=20140101191404",
+                    "info" : {
+                        "alias" : "Warren Worthington III",
+                        "powers" : ["Angelic Wings", "Archangel Form", "Metal Wings when Archangel", "Iron Feather Projectiles when Archangel"],
+                        "movies/tv" : ["X-Men The Last Stand", "X-Men Apocalypse"]
+                    }
+                },
+                {
+                    "name" : "Rogue",
+                    "image" : "https://upload.wikimedia.org/wikipedia/en/e/e4/Anna_Paquin_Rogue.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+                    "info" : {
+                        "alias" : "Anna Marie",
+                        "powers" : ["Skin-to-Skin absorption of powers, skills, memories, and life energy", "flight", "strength"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Shadowcat",
+                    "image" : "https://static.wikia.nocookie.net/x-men-movies-canon/images/a/a1/Kitty_Pryde_in_X3.jpg/revision/latest?cb=20121223150418",
+                    "info" : {
+                        "alias" : "Kitty Pryde",
+                        "powers" : ["Phasing", "Tech Disruption", "Chronoskimming (The ability to send ones conscious back in time)"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Colossus",
+                    "image" : "https://static.wikia.nocookie.net/xmenmovies/images/a/a2/Deadpool-colossus-vest.jpg/revision/latest/scale-to-width-down/1200?cb=20200219081433",
+                    "info" : {
+                        "alias" : "Piotr Nikolaievitch Rasputin",
+                        "powers" : ["Metal Skin", "Strength", "Durability"],
+                        "movies/tv" : ["X2", "X-Men The Last Stand", "X-Men Days of Future Past", "Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Bishop",
+                    "image" : "https://static.wikia.nocookie.net/marvelmovies/images/9/95/10401411_794429760587482_7779907541090916941_n.jpg/revision/latest/scale-to-width-down/250?cb=20140610155423",
+                    "info" : {
+                        "alias" : "Lucas Bishop",
+                        "powers" : ["Energy Absorbtion", "Concussive Blasts", "Body like a battery"],
+                        "movies/tv" : ["X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Warpath",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBmS-QKcBV5vpOBnAnkF3VbSGZMKR5DJXRUCCu5ZMefQ&s=10",
+                    "info" : {
+                        "alias" : "James Proudstar",
+                        "powers" : ["Hightened Senses", "Strength", "Durability", "Speed", "Agility", "Dual Knife Proficient"],
+                        "movies/tv" : ["X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Blink",
+                    "image" : "https://static.wikia.nocookie.net/xmenmovies/images/d/da/XMDOFP_Blink_Character_Poster.jpg/revision/latest?cb=20140624193859",
+                    "info" : {
+                        "alias" : "Clarice Fong",
+                        "powers" : ["Portal Teleportation", "Portal Creation"],
+                        "movies/tv" : ["X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Quicksilver",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Quicksilver_Infobox.jpg/revision/latest/thumbnail/width/360/height/450?cb=20241211144208",
+                    "info" : {
+                        "alias" : "Pietro Maximoff",
+                        "powers" : ["Super Speed", "Super Reflexes"],
+                        "movies/tv" : ["Avengers Age of Ultron", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "Young Avengers",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" :"Ms. Marvel", 
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUr9E7ZFNqT5HtVLINzKBtTdJWL5rD3ugGjfcB_OmPFQ&s",
+                    "info" : {
+                        "alias" : "Kamala Khan",
+                        "powers" : ["Hard Light Constructs", "Morphing", "Elongation", "Accelerated Healing", "Bioluminescence", "Noor Energy Manipulation"],
+                        "movies/tv" : ["Ms. Marvel", "The Marvels", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Stature",
+                    "image" : "https://static.wikia.nocookie.net/superhero-films/images/d/d6/W8p79um9.png/revision/latest?cb=20231019232348",
+                    "info" : {
+                        "alias" : "Cassie Lang",
+                        "powers" : ["Shrinking/Growing", "Pym Particles"],
+                        "movies/tv" : ["Ant-Man", "Ant-Man and the Wasp", "Avengers Endgame", "Ant-Man and the Wasp Quantamania", "Avengers Doomsday"]
+                    }
+                }, 
+                {
+                    "name" : "Hawkeye",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d9/Kate_Bishop_Infobox.jpg/revision/latest?cb=20240222150059",
+                    "info" : {
+                        "alias" : "Kate Bishop",
+                        "powers" : ["Archer", "Hand-to-Hand Combat", "Tactician"],
+                        "movies/tv" : ["Hawkeye", "The Marvels", "Avengers Doomsday"]
+                    }
+                }
+            ],
+            "unconfirmed" : [
+                {
+                    "name" : "Wiccan",
+                    "image" : "https://static.wikia.nocookie.net/heroes-and-villain/images/e/e9/Wiccan_%28Marvel%29.jpg/revision/latest?cb=20241110175500",
+                    "info" : {
+                        "alias" : "Billy Maximoff",
+                        "powers" : ["Chaos Magic", "Reality Altercation", "Possession"],
+                        "movies/tv" : ["WandaVision", "Doctor Strange and the Multiverse of Madness" ,"Agatha All Along", "VisionQuest"]
+                    }
+                },
+                {
+                    "name" : "Speed",
+                    "image" : "https://static.wikia.nocookie.net/p__/images/f/fb/Speed-VisionQuest.png/revision/latest?cb=20261117221025&path-prefix=protagonist",
+                    "info" : {
+                        "alias" : "Tommy Maximoff",
+                        "powers" : ["Speed", "Phasing", "Molecular Destabilation"],
+                        "movies/tv" : ["WandaVision", "Doctor Strange and the Multiverse of Madness", "VisionQuest"]
+                    }
+                },
+                {
+                    "name" : "Patriot",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fd/Eli_Bradley_Headshot.png/revision/latest?cb=20210423141633",
+                    "info" : {
+                        "alias" : "Eli Bradely",
+                        "powers" : ["Temporary Super Solider Serum", "Shield"],
+                        "movies/tv" : ["Falcon and Winter Solider"]
+                    }
+                },
+                {
+                    "name" : "Iron Heart",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/12/Ironheart_Armor-_Mark_V.png/revision/latest?cb=20250702181022",
+                    "info" : {
+                        "alias" : "Riri Williams",
+                        "powers" : ["Iron Man Suit", "Magic fused Tech", "Super Intelligence"],
+                        "movies/tv" : ["Black Panther Wakanda Forever", "Iron Heart"]
+                    }
+                },
+                {
+                    "name" : "America Chavez",
+                    "image" : "https://i.redd.it/4curwlk53qqa1.png",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Multiverse Portal Manipulation", "Strength", "Multiverse Travel"],
+                        "movies/tv" : ["Doctor Strange and the Multiverse of Madness"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "X-Force",
+        "members" : {
+            "confirmed" : null,
+            "unconfirmed" : [
+                {
+                    "name" : "Deadpool",
+                    "image" : "https://static.wikia.nocookie.net/xmenmovies/images/9/94/Deadpool_Textless.jpg/revision/latest?cb=20200608174908",
+                    "info" : {
+                        "alias" : "Wade Wilson",
+                        "powers" : ["Swordsman", "Marksmen", "Healing", "4th Wall Perception"],
+                        "movies/tv" : ["X-Men Origins Wolverine", "Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Wolverine",
+                    "image" : "https://i.pinimg.com/736x/2c/16/e8/2c16e80181de9b57021157827dba2726.jpg",
+                    "info" : {
+                        "alias" : "James Logan Howlett",
+                        "powers" : ["Adamantium Skeleton"," Heighten Senses", "Metal Claws", "Longevity", "Healing Factor"],
+                        "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Origins Wolverine", "X-Men Days of Future Past", "X-Men First Class", "X-Men Apocalypse", "Logan", "Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "X-23",
+                    "image" : "https://upload.wikimedia.org/wikipedia/en/0/06/Dafne_Keen_as_X-23_-_Deadpool_and_Wolverine.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
+                    "info" : {
+                        "alias" : "Laura Kinney",
+                        "powers" : ["Healing Factor", "Hightened Senses", "Agility", "Super Reflexes", "Adamantium Skeleton", "Metal Claws"],
+                        "movies/tv" : ["Logan", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Negasonic Teenage Warhead",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cd/Negasonic_Teenage_Warhead.png/revision/latest?cb=20240813155025",
+                    "info" : {
+                        "alias" : "Ellie Phimister",
+                        "powers" : ["Missle", "Detonation", "Explosion"],
+                        "movies/tv" : ["Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Yukio",
+                    "image" : "https://static.wikia.nocookie.net/ultimate-marvel-cinematic-universe/images/f/f4/Screenshot_20191220-123829.jpg/revision/latest?cb=20191220173936",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Electrokinesis", "Tech Savvy", "Martial Artist", "Acrobatics", "Blade Proficient"],
+                        "movies/tv" : ["Deadpool 2", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Blade",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/Blade_-_Universe_Defender_Blade_Infobox.png/revision/latest?cb=20240805142814",
+                    "info" : {
+                        "alias" : "Eric Brooks",
+                        "powers" : ["strength", "Speed", "reflexes", "Heighten Senses", "Healing"],
+                        "movies/tv" : ["Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Elektra",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/88/Elektra_-_Forgotten_Elektra_Infobox.png/revision/latest?cb=20240806014530",
+                    "info" : {
+                        "alias" : "Elektra Natchios",
+                        "powers" : ["Strength", "Durable", "Endurance", "Speed", "Stamina", "Hand-to-Hand Combat"],
+                        "movies/tv" : ["Daredevil", "The Defenders", "Deadpool and Wolverine"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "Defenders",
+        "members" : {
+            "confirmed" : null,
+            "unconfirmed" : [
+                {
+                    "name" : "Daredevil",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4A_a9S63IubB0dit7n5E07zFOa3xcpzKWfHNRYtuh9A&s=10",
+                    "info" : {
+                        "alias" : "Matt Murdock",
+                        "powers" : ["Enhanced Senses", "Acrobat", "Lawyer", "Martial Artist"],
+                        "movies/tv" : ["Daredevil", "Iron Fist", "Luke Cage", "Jessica Jones", "The Defenders", "The Punisher", "Spider-Man No Way Home", "She-Hulk", "Daredevil Born Again"]
+                    }
+                },
+                {
+                    "name" : "Iron Fist",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e7/Iron_Fist_%28S2%29.jpg/revision/latest?cb=20240308171726",
+                    "info" : {
+                        "alias" : "Danny Rand",
+                        "powers" : ["Chi Manipulation", "Martial Artist", "The Iron Fist"],
+                        "movies/tv" : ["Iron Fist", "Luke Cage", "Daredevil", "Jessica Jones", "The Defenders"]
+                    }
+                },
+                {
+                    "name" : "Jessica Jones",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/8a/Jessica_Jones_Infobox.png/revision/latest?cb=20260506204207",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Super Strength", "Durability", "Healing"],
+                        "movies/tv" : ["Jessica Jones", "Daredevil", "Iron Fist", "Luke Cage", "The Defenders", "Daredevil Born Again"]
+                    }
+                },
+                {
+                    "name" : "Luke Cage",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3FAugYZw2ViLP5bmFS6-bgzsFwJrNQoKpqglbV3R5Q&s=10",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Unbreakable Skin", "Strength"],
+                        "movies/tv" : ["Luke Cage", "Jessica Jones", "Daredevil", "Iron Fist", "The Defenders", "Daredevil Born Again"]
+                    }
+                },
+                {
+                    "name" : "Misty Knight",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlkNdl4x0dgcjFTMnLW14aXqQei2-fD1hqvrNppDrppTw2MNZEF2BXkX4&s=10",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Cybernetic Arm", "Hand-to-Hand Combat", "Detective"],
+                        "movies/tv" : ["Luke Cage", "Iron Fist", "The Defenders"]
+                    }
+                },
+                {
+                    "name" : "Colleen Wing",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/70/Colleen_Wing.jpg/revision/latest?cb=20170306022333",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Chi Manipulation", "Iron Fist", "Swordsman"],
+                        "movies/tv" : ["Iron Fist", "The Defenders"]
+                    }
+                },
+                {
+                    "name" : "Punisher",
+                    "image" : "https://static.wikia.nocookie.net/mcu-spiderman/images/5/50/Punisher.PNG/revision/latest?cb=20260730114318",
+                    "info" : {
+                        "alias" : "Frank Castle",
+                        "powers" : ["Marksman", "Hand-to-Hand Combat", "Explosive Expert", "Durable"],
+                        "movies/tv" : ["Daredevil", "The Punisher", "Daredevil Born Again", "Punisher One Last Kill", "Spider-Man Brand New Day"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "The Time Variance Authority (TVA)",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" : "Loki",
+                    "image" : "https://i.ebayimg.com/00/s/MTYwMFgxMjAw/z/DV8AAeSwS09q1YRd/$_57.PNG?set_id=880000500F",
+                    "info" : {
+                        "alias" : "Loki Odison",
+                        "powers" : ["Asgaurdian Magic", "god of Stories", "Time Manipulation"],
+                        "movies/tv" : ["Thor", "Avengers", "Thor the Dark World", "Thor Ragnarok", "Avengers Infinity War", "Avengers Endgame", "Loki", "Avengers Doomsday"]
+                    }
+                }
+            ],
+            "unconfirmed" : [
+                {
+                    "name" : "Sylvie",
+                    "image" : "https://m.media-amazon.com/images/I/81vWIFCXYIL._AC_UF894,1000_QL80_.jpg",
+                    "info" : {
+                        "alias" : "Loki Odison",
+                        "powers" : ["Asgaurdian Magic", "Illusions"],
+                        "movies/tv" : ["Loki"]
+                    }
+                },
+                {
+                    "name" : "Mobius",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0-E6DxXfLnKrYdm4zxH5k1h-YTQwLK67691xqfchBcBZTfLjFgKOUD8g&s=10",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Tempural Pad", "Time Travel", "Prune Sticks"],
+                        "movies/tv" : ["Loki", "Avengers Endgame"]
+                    }
+                },
+                {
+                    "name" : "B-15",
+                    "image" : "https://thedirect.s3.amazonaws.com/media/photos/Hunter_B_15.jpg",
+                    "info" : {
+                        "alias" : null,
+                        "powers": ["Tempural Pad", "Time Travel", "Prune Sticks"],
+                        "movies/tv" : ["Loki", "Deadpool and Wolverine"]
+                    }
+                },
+                {
+                    "name" : "Casey",
+                    "image" : "https://pbs.twimg.com/media/E4bBn75WYAI2ito?format=jpg&name=large",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Tempural Pad", "Time Travel", "Prune Sticks"],
+                        "movies/tv" : ["Loki", "Avengers Endgame"]
+                    }
+                },
+                {
+                    "name" : "Ouroboros",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4H97HVp-8oJ7Pq6PPh-daC7R0Es8kXSSQiDKV_At2Q&s=10",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Tempural Pad", "Time Travel", "Intelligence"],
+                        "movies/tv" : ["Loki", "Avengers Endgame"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "Villains",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" : "Doctor Doom",
+                    "image" : "https://cdn.moviefone.com/admin-uploads/highlights/images/avengers-doomsday-character-poster-doctor-doom_CVj5ISmH.webp",
+                    "info" : {
+                        "alias" : "Victor Von Doom",
+                        "powers" : ["Super Intelligence", "Socery", "Dark Magic", "Armor", "Power Absorption", "God Emperor"],
+                        "movies/tv" : ["Fantastic Four First Steps", "Avengers Endgame", "Spider-Man Brand New Day", "VisionQuest", "Avengers Doomsday"]
+                    }
+                }
+            ],
+            "unconfirmed" : [
+                {
+                    "name" : "The Leader",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c4/Samuel_Sterns_Infobox.jpg/revision/latest?cb=20250304023043",
+                    "info" : {
+                        "alias" : "Samuel Sterns",
+                        "powers" : ["Super Intelligence", "Precognition"],
+                        "movies/tv" : ["Incredible Hulk", "Captain America Brave New World"]
+                    }
+                }, 
+                {
+                    "name" : "Red Hulk",
+                    "image" : "https://static.wikia.nocookie.net/disney/images/6/65/Profile_-_Red_Hulk.png/revision/latest?cb=20250714150758",
+                    "info" : {
+                        "alias" : "Thaddeus E. 'Thunderbolt' Ross",
+                        "powers" : ["Gamma Radiation", "Monster", "Strength", "Muscle Growth", "Durable", "Rampage"],
+                        "movies/tv" : ["Incredible Hulk", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "Captain America Brave New World"]
+                    }
+                },
+                {
+                    "name" : "Ultron",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6a/Ultron_Infobox.jpg/revision/latest?cb=20261116120014",
+                    "info" : {
+                        "alias" : null,
+                        "powers" : ["Technopath", "Strength", "Energy Blasts", "Strength"],
+                        "movies/tv" : ["Avengers Age of Ultron", "VisionQuest"]
+                    }
+                }
+            ]
+        }
+    }
+
+]
