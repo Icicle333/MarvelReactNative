@@ -1,6 +1,6 @@
 
 export interface HeroInfo {
-    alias: string;
+    alias: string | null;
     powers: string[];
     "movies/tv": string[];
 }
