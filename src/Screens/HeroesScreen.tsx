@@ -22,7 +22,7 @@ export default function HeroesScreen({route, navigation}: Props) {
             <Image source = {{uri: item.image}} style = {styles.avatar}/>
             <View>
                 <Text style = {styles.name}>{item.name}</Text>
-                <Text style = {styles.alias}>{item.info.alias ?? 'No know alias'}</Text>
+                <Text style = {styles.alias}>{item.info.alias ?? 'No other alias'}</Text>
             </View>
         </TouchableOpacity>
     );

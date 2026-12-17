@@ -12,7 +12,7 @@ export default function InfoScreen({route}: Props){
        <ScrollView style = {styles.container} contentContainerStyle = {styles.container}>
             <Image source={{uri : hero.image}} style = {styles.heroImage} resizeMode='contain'/>
             <Text style = {styles.name}>{hero.name}</Text>
-            <Text style = {styles.alias}>Alias: {hero.info.alias}</Text>
+            <Text style = {styles.alias}>Alias: {hero.info.alias ?? "No Other Alias"}</Text>
             <Text style = {styles.alias}>Actor: {hero.info.actor}</Text>
             <Text style = {styles.heading}>Bio (MCU Phases 4-6)</Text>
             <Text style = {styles.bio}>{hero.info.bio}</Text>

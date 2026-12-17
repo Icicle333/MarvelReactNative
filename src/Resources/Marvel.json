@@ -214,6 +214,17 @@
                         "powers" : ["Widow Sting", "Red Room training", "Acrobatics", "Resistant to Mind Control", "Espionage", "Tactician"],
                         "movies/tv" : ["Iron Man II", "Avengers", "Captain America The Winter Soldier", "Avengers Age of Ultron", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "Black Widow"]
                     }
+                },
+                {
+                    "name" : "She-Hulk",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWzoy9J7G8-RE0OJwm6EsAsqd4oU3nbYAgpBM3ToJj1kuGP8Jak88ZEs4&s=10",
+                    "info" : {
+                        "alias" : "Jennifer 'Jen' Walters",
+                        "actor" : "Tatiana Maslany",
+                        "bio" : "The cousin of Bruce Banner, after an accident that causes Bruce Banner's blood to accidentally go into Jen, she obtains the strength and durability of the Hulk but since its not a direct creation, there is no monster side of her. After her powers and identity is exposed to the world, a law group that represents superpowered beings in court asked her to be the face of their law firm. Jen accepts and her first client is the Abomination, Hulk's sworn enemy. Jen defends Abomoniation and gets him out on paroll but everyone around her keeps trying to exploit her. Some want her powers, some want her monster side, but overall, Jen doesn't want the heroics, the stardom, the fame, all she wants is to represent people who don't get fair representation in court and help prove their innocense's. Jen is an Attorney first, Hulk second.",
+                        "movies/tv" : ["She-Hulk"],
+                        "powers" : ["Lawyer", "Strength", "Durability"]
+                    }
                 }
             ]
         }
@@ -239,7 +250,7 @@
                     "info" : {
                         "alias" : "Alexi Shostakov",
                         "actor" : "David Harbor",
-                        "bio" : "Alexi is the Soviet's answer to Super Soldiers. During the cold war, Alexi was nickednamed the Russian Captain America but was thrown away in jail after the Cold War. Betrayed by his country, Alexi is rescued by his daughters and wants to rectify his actions. Before he was locked away, he sold his daughters to the Red Room who trained them to be lethal assassins. Alexi after being rescued by them, manages to rectify his past and moves to America with Yelena. No one knows what happened to Alexi before/during the blip, many assume that he was indeed blipped away. A year after Natasha died, Alexi believed it was better for him to be far away from Yelena, who was in extreme grief from her sister dying. ",
+                        "bio" : "Alexi is the Soviet's answer to Super Soldiers. During the cold war, Alexi was nickednamed the Russian Captain America but was thrown away in jail after the Cold War. Betrayed by his country, Alexi is rescued by his daughters and wants to rectify his actions. Before he was locked away, he sold his daughters to the Red Room who trained them to be lethal assassins. Alexi after being rescued by them, manages to rectify his past and moves to America with Yelena. No one knows what happened to Alexi before/during the blip, many assume that he was indeed blipped away. A year after Natasha died, Alexi believed it was better for him to be far away from Yelena, who was in extreme grief from her sister dying. After Yelena returned home, Alexi says to her she needs to find a higher calling, that her sister knew what it was. For Alexi however, he became an limo driver. However, after overhearing from a client that Yelena was going to die, Alexi shows up and joins Yelena and other assassings to fight against their employer. After nearly being killed by the employer, Alexi and Yelena talk and reconnect, promising to never abadon each other again. After saving the world from the Void, Alexi is a New Avenger, finally getting to be the hero he always wanted to be.",
                         "powers" : ["Super Solider", "Soviet Shield", "Espionage"],
                         "movies/tv" : ["Black Widow", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
                     }
@@ -249,8 +260,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2CSNZk2OsotGppbF5fqund6e7V-PvA5NBAc0T7IWfnFVRVsPST3tbMU&s=10",
                     "info" : {
                         "alias" : "Bucky Barnes",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Sebastian Stan",
+                        "bio" : "Bucky journey after Endgame has been one of healing. Bucky had tons of regrets, from him being brainwashed by Hydra to also being played by Zemo, Bucky had tons of regrets. Bucky began his journey by working with the US government arrest all the people who hired him. Bucky later worked with Sam to take on the Flag Smashers where in order to defeat them, he had to free Zemo from his prison. However, when Zemo tried pushing Bucky to kill him, Bucky instead brings him to the Wakandans for the murder of their king. After stopping the Flag Smashers, Bucky stayed by Sam's side when he became Captain America. At first, he was angry at Sam for not taking up the shield, believing that the shield was better in Sam's hands than it ever could be in his. Bucky after helping Sam become the new Captain America ran and won a congressional seat. However, his career is short when Valentina, the head of the CIA, is accussed of human experimentation and illegal experiments, which leads to Bucky tracking down her assassins. Bucky was planning on having them testify infront of Congress but when the threat of an unstable super powered being came up, Bucky takes them to fight against it. Bucky understands the feelings of regret and sadness, Bucky entire journey has been of healing and rectifing mistakes of the past, which gets these assassins who can't work together able to set aside their differences and join a higher calling. Bucky works with assassins to stop Valentina and is now apart of the New Avengers, but now there is a rift between them and Sam Wilson over who the Avengers actually are.",
                         "powers" : ["Vibranium Arm", "Marksmen", "Super Solider"],
                         "movies/tv" : ["Captain America", "Captain America The Winter Soldier", "Captain America Civil War", "Black Panther", "Avengers Infinity War", "Avengers Endgame", "Falcon and Winter Solider", "Captain America Brave New World", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
                     }
@@ -260,8 +271,8 @@
                     "image" : "https://static.wikia.nocookie.net/p__/images/6/6f/Thunderbolts_2025_poster_textless_09_by_mintmovi3_djpdbax-fullview.jpg/revision/latest/scale-to-width-down/1200?cb=20250801193012&path-prefix=protagonist",
                     "info" : {
                         "alias" : "John Walker",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Wyatt Russel",
+                        "bio" : "A US soldier, Walker was chosen by the US government to become Captain America after Sam Wilson refused to accept the mantle. However, he was tasked with living up to an impossible standard. Everyone except his friend, Lamarr, wanted him to fail. It wasn't until Lamarr's death where he snapped and murdered an inoccent person in the middle of a foreign country. Walker was revoked of everything that he has spent his whole life building. His wife and child leave him, and he snaps. He takes a counterfit super soldier serum which gives him powers but also increases his aggression. He tries to get revenge for Lamarr's death but instead take the high road and start to work to rebuild his life after his crash out. Valentina takes adavantage of this and starts promitting him as the U.S. Agent and gave him a false sense of rightousness. Years later, Walker is tricked by Valentina to kill a bunch of assassins who also work for Valentina. After realizing they have been played, Walker works with the other assassins to escape, however, he is reminded of everything he has lost. He is a soldier now without purpose, no mission, no reason, just, nothing. Walker confronts Valentina but is forced to fight against the Sentry, who becomes the Void and begins to destroy the world. Walker witnesses one of the assassins enter into the shadow realm and convinces the other assassins to follow with them. Walker works with the assissins to free the Sentry from the void and finally found his heroic calling, finally found his reason for fighting. For years, he was lost, but now, he is ready to give everything he has to stop Doom and save the world, even if the world hates him.",
                         "powers" : ["Super Soldier Serum", "Taco Shield", "Marksmen", "Army Training"],
                         "movies/tv" : ["Falcon and Winter Solider", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
                     }
@@ -271,8 +282,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4f/Ghost_Infobox.jpg/revision/latest?cb=20260313234608",
                     "info" : {
                         "alias" : "Ava Starr",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Hannah John-Kamen",
+                        "bio" : "Ava during the blip came in contact with Valentina, who utilizes her powers to do shadow ops. Ava since Endgame has stabilized her body, but can now only turn invisible/transparent for a couple of minutes. Ava is tricked by Valentina to take out her assassins but after killing Taskmaster, its revealed that they all have been played. Not wanting to be someone else's weapon again, she works with the remaining assassins to find Valentina and stop her project Sentry project. However, her trust in others have been shakened. She has been betrayed by S.H.I.E.L.D, Valentina, Bob Foster, nearly every person in her life has betrayed her and she is quick to abadon them. However, working with these assassins, now the New Avengers, she finally found a place to call home, people who she trusts, and she is ready to maintain this life by whatever means necessary.",
                         "powers" : ["Phasing", "Invisibility", "S.H.I.E.L.D Training"],
                         "movies/tv" : ["Ant-Man and the Wasp", "Thunderbolts: The New Avengers", "Avengers Doomsday"]
                     }
@@ -281,9 +292,9 @@
                     "name" : "Sentry",
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5gbTPpeqJQXnd0hpbgiOXAL1YMpwbxolBi9nnz-U1TW4q_SK4kMYxRTU&s=10",
                     "info" : {
-                        "alias" : "Robert /'Bob/' Renolds",
-                        "actor" : "",
-                        "bio" : "",
+                        "alias" : "Robert 'Bob' Renolds",
+                        "actor" : "Lewis Pullman",
+                        "bio" : "A mentally unstable mess. Bob his entire life has been abused by his father, everything in his life has gone wrong, faced with a depression and an alternate personality that is the embodiment of his depression, he turned to drugs and any thing that can make him feel happy. When word gets out that there is a drug that make one feel super, he takes it without thought. However, although he gets super powers, his alternate personality also got powers. Valentina locks him up believing he died but he wakes up when Valentina's assassins start fighting each other. When he wakes, he can't remember getting powers until they activate when he and the assassins are escaping Valentina. Bob's powers causes Valentina to try to weaponize him but Bob starts getting a god complex. Valentina tries to kill him again but the Void awakens inside him. The New Avengers work together to find Bob inside the void and bring him back to senses, however, he can't remember what he does when he is in his void state so the New Avengers watch over him. Sentry is the New Avengers most powerful member but also the most deadily, and its that power that will change the tide in their fight against Doom.",
                         "powers" : ["Strength", "Flight", "Telekenisis", "The Void", "Energy Manipulation", "Indestructible", "Mentally Unstable"],
                         "movies/tv" : ["Thunderbolts: The New Avengers", "Avengers Doomsday"]
                     }
@@ -295,10 +306,97 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/25/Valentina_Allegra_de_Fontaine_Infobox.png/revision/latest/thumbnail/width/360/height/360?cb=20250828180751",
                     "info" :{
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Julia Louis-Dreyfus",
+                        "bio" : "She is a master manipulator and dangerous woman. When she was young, she quickly learned that in life, there are bad guys and worse guys, and you need to be the worse in order to survive. Whether through false promises, manipulation, or power, she will do anything to keep herself on top. She recruited Walker, Yelena, Ghost, and Taskmaster to working with her however she betrays them all when she is up for impeachment and about to loose all of her power. She abuses it and tries to spin a story of The Sentry but that fails when the Void takes over. In order to save her face and reputation, she creates the New Avengers, but now, she doesn't control them, they control her.",
                         "powers" : ["O.X.E Chairwomen", "Director of CIA", "Manipulator"],
                         "movies/tv" : ["Black Widow", "Falcon and Winter Solider", "Black Panther Wakanda Forever", "Thunderbolts: The New Avengers"]
+                    }
+                }
+            ]
+        }
+    },
+    {
+        "name" : "The Wakandans/Talokans",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" : "Black Panther",
+                    "image": "https://i.ebayimg.com/images/g/RzUAAOSw6IdkJTYk/s-l1200.jpg",
+                    "info": {
+                        "alias" : "Shuri",
+                        "actor" : "Letitia Wright",
+                        "bio" : "The sister of T'Challa, Shuri was unable to rescue her brother from a mysterious illness brought upon him by the same thing that gave him his powers. Shuri stopped believing in their god and ancestor realm, devouting everything to her science, however, that doesn't last. When Namor threatens to destroy the surface world, Shuri works to stop war from consuming everything. She tries to reason with Namor but Namor doesn't believe that there can ever be peace, all he wants is to stay hidden. Namor attacks Wakanda and kills Shuri's mother, now, Shuri is alone. Shuri realizes that the world needs the Black Panther, so she works to find a way to replicate their power. Shuri manages to replicate it, but she is met with Killmonger, who says that grief and revenge is consuming her. Shuri launches war against Namor and his people and before Shuri lands the killing blow, she insteads make peace with Namor and together, they stop the war and come to an agreement, Wakanda will protect their secret, Namor spears the Surface World. Shuri then gives up the throne and finally grieves her mother and her brother. At the end, she learns that T'Challa has a son and its that son that Shuri will fight to protect, to ensure that her brother's legacy and her family lives on in him.",
+                        "powers" : ["Scientist", "Inventor", "Vibranium Mastery", "Black Panther Suit", "Kinentic Energy Absorption", "Sonar Blasts", "Strength", "Claws", "Speed"],
+                        "movies/tv" : ["Black Panther", "Avengers Infinity War", "Avengers Endgame", "Black Panther Wakanda Forever", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "M'Baku",
+                    "image" : "https://shoptrends.com/pub/media/catalog/product/p/o/pod16880-1.jpg",
+                    "info" : {
+                        "alias" : null,
+                        "actor" : "Winston Duke",
+                        "bio" : "The Leader of the J'Bari of Wakanda, M'Baku promised to look after Shuri after her brother and mother died, eventually leading to Shuri giving him the thrown and the crown since he is the best person to lead Wakanda until Shuri can properly take the thrown.",
+                        "powers" : ["Strength", "Leader"],
+                        "movies/tv" : ["Black Panther", "Avengers Infinity War", "Avengers Endgame", "Black Panther Wakanda Forever", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Namor",
+                    "image" : "https://s3.us-east-2.amazonaws.com/media.trendsinternational.com/23465-basecapture.jpg",
+                    "info" : {
+                        "alias" : null,
+                        "actor" : "Tenoch Huerta",
+                        "bio" : "The King of Talokan, he has been alive for hundreds of years, being one of the first mutants. After witnessing the horros of humanity, Namor vowed to destroy the surface world. He plotted to ignite war amongst his people and the surface world, killed the Queen of Wakanda, and tried to wage war with the surface world but a vengeful Shuri fought against and nearly killed him. They agreed to end this conflict as long as Wakanda keeps their secret. Namor will do anything for his people, even if it means destroying entire universes to do so.",
+                        "powers" : ["Talokan Physiology", "Flight", "Strength", "Swift Swimming", "Trident"],
+                        "movies/tv" : ["Black Panther Wakanda Forever", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Namora",
+                    "image" : "https://i5.walmartimages.com/seo/Marvel-Black-Panther-Wakanda-Forever-Namora-One-Sheet-Wall-Poster-14-725-x-22-375_e442eff5-0954-46d2-9f42-84f4d7b269b3.2d8f4a1e547944a76cad228d891524ca.jpeg",
+                    "info" : {
+                        "actor" : "Mabel Cadena",
+                        "alias" : null,
+                        "bio" : "Namor right hand commander, she leads and advise Namor for the better sake of Talokan",
+                        "powers" : ["Talokan Physiology", "Trident"],
+                        "movies/tv" : ["Black Panther Wakanda Forever", "Avengers Doomsday"]
+                    }
+                },
+                {
+                    "name" : "Attuma",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0HB7baTDITcsTCFOW9mKnF2Z-TEw6vOqksfJjvdp7E0sT2aQQB_6RcTg&s=10",
+                    "info" : {
+                        "alias" : null,
+                        "actor" : "Alex Livinalli",
+                        "bio" : "One of Namor's commanders, loyal to Talokan and will do anything to preserve his kingdom",
+                        "movies/tv" : ["Black Panther Wakanda Forever", "Avengers Doomsday"],
+                        "powers" : ["Talokan Physiology", "Trident"]
+
+                    }
+                }
+            ],
+            "unconfirmed" : [
+                {
+                    "name" : "Nakia",
+                    "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2f/Black_Panther_Wakanda_Forever_poster_025_Textless.jpg/revision/latest/thumbnail/width/360/height/360?cb=20240802143959",
+                    "info" : {
+                        "alias" : null,
+                        "actor" : "Lupita Nyongo'o",
+                        "bio" : "Before the blip, she and T'Challa had a child together. Nakia left Wakanda with T'Challa's and his mother permission to protect the child from any threats to the throne. Nakia raised their son and when their father died, she kept him isolated, raising him by herself. Nakia told Shuri her secret and together, they will protect T'Challa's child from any threat.",
+                        "powers" : ["Espionage", "Vibranium Throwing Discs"],
+                        "movies/tv" : ["Black Panther", "Black Panther Wakanda Forever"]
+                    } 
+                },
+                {
+                    "name" : "Midnight Angel",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShcI5FPwMZJWIyx8gXhT6JJhnmTk0zUFWZMb9606uJ2Q&s=10",
+                    "info" : {
+                        "alias" : "General Okoye of the Dora Milaje",
+                        "actor": "Danai Gurira",
+                        "bio" : "After failing to protect Shuri from Namor, she is stripped of her title as general of the Dora Milaje and Okoye went through a journey of self discovery, who is she without the title. When Shuri went to war against Namor, she fought alongside her queen utilzing the Midnight Angel Armor, she fights Namor and restores her title as general of the Dora Milajae.",
+                        "movies/tv" : ["Black Panther", "Avengers Infinity War", "Avengers Endgame", "Black Panther Wakanda Forever"],
+                        "powers" : ["Midnight Angel Armor", "Vibranium Spear", "General"]
                     }
                 }
             ]
@@ -313,8 +411,8 @@
                     "image" : "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/reed-richards-the-fantastic-four-and-thor-in-avengers-doomsday.jpg?w=1600&h=900&fit=crop",
                     "info" : {
                         "alias" : "Reed Richards",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Pedro Pascal",
+                        "bio" : "Scientist from Earth 828, he is the leader of the Fantastic Four. After he and his family comes in contact with cosmic rays during a space mission, he devolps a stretchy power. He leads the Fantastic Four and heads majority of the scientific advancement of his universe. However, Reed always puts science before others, wanting to further the advancement of science. 4 years after the Fantastic Four forms, his wife, Sue, tells him that she is pregnant. Reed wanted to make sure that their anomalies don't affect the child and at first, the believed that the child is normal, that he is only human, however, that will later be proven untrue. When the cosmic entity, Galactus, sends his hearld to Earth, the FF4 goes up to space to talk with Galactus about sparing their world. Reed learns than from Galactus that he will spare their world if he gives him his son. Reed rejects this plea and fleas back to Earth and comes up with a new plan to defeat Galactus, to teleport the Earth away from Galactus. However, this plan fails when his hearold destroys all but 1 teleporter. Reed and Sue talk about what to do and they agree that they use their son to lure Galactus to then use the last teleporter to send Galactus to the other end of the universe. They succeed and Reed learns that Franklin has an unknown cosmic reality altering power. Reed will defend his family, even from friends if they want to do harm to the universe.",
                         "powers" : ["Super Intelligence", "Elasticity", "Strechy", "Durable", "Flexible", "Leader"],
                         "movies/tv" : ["Doctor Strange and the Multiverse of Madness", "Fantastic Four First Steps", "Avengers Doomsday"]
                     }
@@ -324,8 +422,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR61y82JRrucnWMf4oElh-6b7c0HKvRZe0FrdRwvWh9AQFqDV3PFdbLNnY&s=10",
                     "info" : {
                         "alias" : "Sue Storm",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Vanessa Kirby",
+                        "bio" : "The wife of Reed Richards, she like him were exposed to the same cosmic rays that gave her the power of force fields. Sue leads the Future Foundation and is the spokesperson for the UN. Sue learns that she is pregnant with their son and she does everything she can to defend him from Galactus. She would never abadon her son but she would also never let the people of Earth die. When she and her brother were younger, their mother died in a car crash and their father practically ignored them. Sue understands the value of family and it was the value that helped her evacuate the people of New York and also helped her husband convince the world to help build the teleporters to stop Galactus. During their fight against Galactus, she died saving Franklin however, she is brought back by Franklin, which then brings wonder on who exactly her son is. Sue years later was reading to her son when Victor shows up, approaching her son.",
                         "powers" : ["Invisibility", "Barrier Creation", "Force Fields", "Force Field Telekinesis", "Intelligence"],
                         "movies/tv" : ["Fantastic Four First Steps", "Avengers Doomsday"]
                     
@@ -336,7 +434,7 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b8/Human_Torch_Infobox.png/revision/latest?cb=20261202224641",
                     "info" : {
                         "alias" : "Johnny Storm",
-                        "actor" : "",
+                        "actor" : "Joseph Quinn",
                         "bio" : "",
                         "powers" : ["Flame Manipulation", "Flight", "Flame Blasts", "Pilot"],
                         "movies/tv" : ["Deadpool and Wolverine", "Fantastic Four First Steps", "Avengers Doomsday"]
