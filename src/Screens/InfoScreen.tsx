@@ -13,7 +13,9 @@ export default function InfoScreen({route}: Props){
             <Image source={{uri : hero.image}} style = {styles.heroImage} resizeMode='contain'/>
             <Text style = {styles.name}>{hero.name}</Text>
             <Text style = {styles.alias}>Alias: {hero.info.alias}</Text>
-
+            <Text style = {styles.alias}>Actor: {hero.info.actor}</Text>
+            <Text style = {styles.heading}>Bio (MCU Phases 4-6)</Text>
+            <Text style = {styles.bio}>{hero.info.bio}</Text>
             <Text style = {styles.heading}>Powers & Abilities</Text>
             <View style = {styles.list}>
                 {hero.info.powers.map((power) => (
@@ -41,5 +43,6 @@ const styles = StyleSheet.create({
     alias: {backgroundColor: '#3ebe21', color: ' #7d3232', fontSize: 16, marginBottom: 20},
     heading: {color: '#E62429', fontSize: 20, fontWeight: 'bold', marginTop: 16, marginBottom: 8},
     list: {backgroundColor: '#1E1E1E', padding: 14, borderRadius: 10},
+    bio: {backgroundColor: '#1E1E1E', color: '#FFFFFF',padding: 14, borderRadius: 10},
     item: {color: '#EAEAEA', fontSize: 15, marginBottom: 6}
 })
