@@ -1,12 +1,12 @@
 import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
-import { createNativeStackNavigator } from '@react-navigation/native-stack';
+import { createStackNavigator } from '@react-navigation/stack';
 import { RootStackParamList } from './src/Data/ParamList';
 import TeamListScreen from './src/Screens/TeamScreen';
 import HeroesScreen from './src/Screens/HeroesScreen';
 import InfoScreen from './src/Screens/InfoScreen';
 
-const Stack = createNativeStackNavigator<RootStackParamList>();
+const Stack = createStackNavigator<RootStackParamList>();
 
 export default function App() {
   return (
