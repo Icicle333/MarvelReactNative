@@ -435,7 +435,7 @@
                     "info" : {
                         "alias" : "Johnny Storm",
                         "actor" : "Joseph Quinn",
-                        "bio" : "",
+                        "bio" : "Johnny is the younger brother of Sue and the brother in law of Mr. Fantastic. Johnny is impulsive but also caring. Not the brightest in the family but will always defend his family from on coming threats. He restored the humanity in the Silver Surfer, he was going to sacrifice himself to save Franklin, now, the family he cares for is in danger from Doom and he will do whatever it takes to save his family.",
                         "powers" : ["Flame Manipulation", "Flight", "Flame Blasts", "Pilot"],
                         "movies/tv" : ["Deadpool and Wolverine", "Fantastic Four First Steps", "Avengers Doomsday"]
                     }
@@ -445,8 +445,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2a/Thing_Infobox.png/revision/latest?cb=20250716011850",
                     "info" : {
                         "alias" : "Ben Grimm", 
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Ebon Moss-Bachrach",
+                        "bio" : "The best friend of Reed Richards, Ben was turned into a monster by the cosmic rays but instead of letting the world treat him like a monster, he is viewed more as a supportive uncle of the family. Always willing to put others before himself, the Thing is the kindest member of the Fantastic Four and always will look out for others when no one looks out for him.",
                         "powers" : ["Super Strength", "Durable", "Under Water Breathing"],
                         "movies/tv" : ["Fantastic Four First Steps", "Avengers Doomsday"]
                     }
@@ -456,8 +456,8 @@
                     "image" : "https://preview.redd.it/will-franklin-richards-be-a-mutant-in-mcu-v0-5rgghfkz0qjg1.jpeg?auto=webp&s=ab97a50b60e60e8be47c1e77fc74343db5e28238",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Ada Scott",
+                        "bio" : "The son of Reed Richards and Sue Storm, Galactus wanted him for his powers and now it seems like Doom wants the young kids power for himself. When he was infant, he brought his mom back from the dead, now, his powers are growing and soon, they may be the key to saving the multiverse from Doom.",
                         "powers" : ["Reality Altercation", "Power Cosmic"],
                         "movies/tv" : ["Fantastic Four First Steps", "Avengers Doomsday"]
                     }
