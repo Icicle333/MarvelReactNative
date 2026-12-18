@@ -475,8 +475,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/4e/Professor_X_-_Earth-10005_Infobox.png/revision/latest?cb=20261121013545",
                     "info" : {
                         "alias" : "Charles Xavier",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Patrick Stewart",
+                        "bio" : "Charles is the founder of the X-Men, a group of mutants who advocate for Mutant rights and defends them from persecution. Charles has been doing this for many years and he will do whatever it takes to make sure there is peace between the mutants and humans.",
                         "powers" : ["Telepath", "Mind Reading"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand","X-Men Origins Wolverine", "X-Men First Class", "The Wolverine" ,"X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "Logan" ,"Doctor Strange and the Multiverse of Madness", "Avengers Doomsday"]
                     }
@@ -486,8 +486,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/4/41/Magneto_Infobox.png/revision/latest?cb=20261121012655",
                     "info" : {
                         "alias" : "Erik Lehnsherr",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Ian McKellen",
+                        "bio" : "A holocaust survivor, Erik has always viewed humanity in its darkest moments but when he met Charles, a battle of values came to be. Often times, Erik is right, but humanity shouldn't be destroyed because of the actions of a few. Erik since than has given up his anger and now fights to preserve the mutants in the face of mutliversal destruction.",
                         "powers" : ["Magnetokinesis", "Electromagnetic Control", "Flight"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "The Wolverine", "X-Men Days of Future Past", "X-Men First Class", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
                     }
@@ -497,8 +497,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSua8PDuTpCPy6HNlZS23bOkXBXjoz_mIxALRh-DSuZTw&s=10",
                     "info" : {
                         "alias" : "Scott Summers",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "James Marsden",
+                        "bio" : "The leader of the X-Men, he will defend the mutants and the humans by whatever means necessary.",
                         "powers" : ["Eye Blasts that shoot radiation from the Punch Dimension"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Origins Wolverine", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
                     }
@@ -508,8 +508,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/86/Beast_Infobox.png/revision/latest/thumbnail/width/360/height/360?cb=20261205161823",
                     "info" : {
                         "alias" : "Hank McCoy",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Kelsey Grammer",
+                        "bio" : "An advocate for mutant rights, he doesn't often enjoy getting into conflict but will raise up arms whenever there is no other choice.",
                         "powers": ["Intelligence", "Strength", "Claws"],
                         "movies/tv" : ["X-Men The Last Stand", "X-Men First Class", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "The Marvels", "Avengers Doomsday"]
                     }
@@ -519,8 +519,8 @@
                     "image" : "https://static.wikia.nocookie.net/p__/images/f/f6/NightcrawlerDoomsday.jpg/revision/latest?cb=20261118213704&path-prefix=protagonist",
                     "info" : {
                         "alias" : "Kurt Wagner",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Alan Cummming",
+                        "bio" : "Used by William Strker to ignite a war between mutants and humans, Nightcrawler was brainwashed into trying to kill the president but was freed and saved by the X-Men, now has often been the voice of reason, he may look like a demon but he is an angel in heart.",
                         "powers" : ["Demonic Appearance", "Tail", "Swordsman", "Teleportation"],
                         "movies/tv" : ["X2", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
                     }
@@ -530,8 +530,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/f8/Mystique_Infobox.jpeg/revision/latest?cb=20261121012137",
                     "info" : {
                         "alias" : "Raven Darkhölme",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Rebecca Romijin",
+                        "bio" : "Loyalist for Magneto and childhood friend of Charles, Raven will always fight for a cause that she believes in, if the X-Men can help her towards her goal, she will fight alongside them.",
                         "powers" : ["Shapshifting", "Espionage"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men First Class", "X-Men Days of Future Past", "X-Men Apocalypse" ,"X-Men Dark Phoenix", "Avengers Doomsday"]
                     }
@@ -541,8 +541,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/a/ab/Gambit_Infobox.png/revision/latest?cb=20261125120812",
                     "info" : {
                         "alias" : "Remy LeBeau",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Channing Tatum",
+                        "bio" : "Originally sent to the void, Gambit escaped when Wolverine and Deadpool did and managed to make it the X-Men, now finally getting his chance to be a hero, he is ready for whatever Doom throws at him.",
                         "powers" : ["Kinetic Energy Manipulation", "Exploading Cards", "Bo Staff Proficient", "Thief"],
                         "movies/tv" : ["X-Men Origins Wolverine","Deadpool and Wolverine", "Avengers Doomsday"]
                     }
@@ -555,8 +555,8 @@
                     "image" : "https://static.wikia.nocookie.net/heroes-and-villain/images/6/6a/Jean_Grey_present.png/revision/latest?cb=20260818030533",
                     "info" : {
                         "alias" : "Jean Grey",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Famke Janssen",
+                        "bio" : "Jean is the host of the Phoenix Force, a cosmic power that can destroy and create life, Jean asked Wolverine to kill her but the Phoenix resurrected her. Now having it under controll, we don't know where she is but is a loyal member of the X-Men and is the wife of Scott Summers",
                         "powers" : ["Phoenix Force", "Telekenisis", "Telepath"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix"]
                     }
@@ -566,8 +566,8 @@
                     "image" : "https://preview.redd.it/storm-v0-seviki0mm47e1.jpeg?auto=webp&s=8c7c7fc71947f750122073a0868cc0d0308e4d57",
                     "info" : {
                         "alias" : "Ororo Munroe",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Halle Berry",
+                        "bio" : "One of the most powerful X-Men, she is able to control the weather and has often been viewed as a goddess in Africa and in comics, is the wife of T'Challa",
                         "powers" : ["Weather Manipulation", "Atmosphere Control", "Flight", "Empathy"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix", "Avengers Doomsday"]
                     }
@@ -577,8 +577,8 @@
                     "image" : "https://i.ytimg.com/vi/kGNEdsWY00s/sddefault.jpg",
                     "info" : {
                         "alias" : "Bobby Drake",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Shawn Ashmore",
+                        "bio" : "The youngest of the X-Men, his relationship with Rogue than Kitty Pryde helepd save the X-Men from Sentinels and now he is MIA. An OMEGA level mutant, he is one of the X-Men's most powerful members and Wolverine's personal beer cooler.",
                         "powers" : ["Cyrokinesis", "Thermokinesis", "Ice Form", "Ice Constructs", "Regeneration"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past"]
                     }
@@ -588,8 +588,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelmovies/images/0/03/AngelPromo2-X3.jpg/revision/latest?cb=20140101191404",
                     "info" : {
                         "alias" : "Warren Worthington III",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Ben Foster",
+                        "bio" : "The son of Warren Worthington II, he is a mutant who refuses to showcase himself pubicly because of family image, but when his dad was being targetted by Magneto, he swoops in and saves him and eventually becomes one of the X-Mens most important members.",
                         "powers" : ["Angelic Wings", "Archangel Form", "Metal Wings when Archangel", "Iron Feather Projectiles when Archangel"],
                         "movies/tv" : ["X-Men The Last Stand", "X-Men Apocalypse"]
                     }
@@ -599,8 +599,8 @@
                     "image" : "https://upload.wikimedia.org/wikipedia/en/e/e4/Anna_Paquin_Rogue.webp?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
                     "info" : {
                         "alias" : "Anna Marie",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Anna Paquin",
+                        "bio" : "Rogue is a member of the X-Men whose power to absorb leaves her unable to touch another person that doesn't stop her from saving her friends.",
                         "powers" : ["Skin-to-Skin absorption of powers, skills, memories, and life energy", "flight", "strength"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past"]
                     }
@@ -610,8 +610,8 @@
                     "image" : "https://static.wikia.nocookie.net/x-men-movies-canon/images/a/a1/Kitty_Pryde_in_X3.jpg/revision/latest?cb=20121223150418",
                     "info" : {
                         "alias" : "Kitty Pryde",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Elliot Page",
+                        "bio" : "With her phasing ability, Kitty is one of the X-Men's youngest members but also its kindest. It was her powers that helped save the X-Men from the Sentinels and it was her abilities that saves hundreds of mutants from being killed by the Sentinels",
                         "powers" : ["Phasing", "Tech Disruption", "Chronoskimming (The ability to send ones conscious back in time)"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Days of Future Past"]
                     }
@@ -621,8 +621,8 @@
                     "image" : "https://static.wikia.nocookie.net/xmenmovies/images/a/a2/Deadpool-colossus-vest.jpg/revision/latest/scale-to-width-down/1200?cb=20200219081433",
                     "info" : {
                         "alias" : "Piotr Nikolaievitch Rasputin",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Stefan Kapičić",
+                        "bio" : "One of the main X-Man that Deadpool interacts with, Piotr believes that Wade can become a hero, he just needs to stop killing. However, when Cable goes back in time to save the future, Piotr fights against the Juggernaut and saves the future before Cable kills the person who destroys the future. Piotr is kindhearted and will always make sure that his friends are never alone and abadoned.",
                         "powers" : ["Metal Skin", "Strength", "Durability"],
                         "movies/tv" : ["X2", "X-Men The Last Stand", "X-Men Days of Future Past", "Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
                     }
@@ -632,8 +632,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelmovies/images/9/95/10401411_794429760587482_7779907541090916941_n.jpg/revision/latest/scale-to-width-down/250?cb=20140610155423",
                     "info" : {
                         "alias" : "Lucas Bishop",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Omar Sy",
+                        "bio" : "A mutant from the future, he fought alongside the X-Men during the Sentinel invasion and will always make sure that his freinds live, tanking any attack if possible.",
                         "powers" : ["Energy Absorbtion", "Concussive Blasts", "Body like a battery"],
                         "movies/tv" : ["X-Men Days of Future Past"]
                     }
@@ -643,8 +643,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBmS-QKcBV5vpOBnAnkF3VbSGZMKR5DJXRUCCu5ZMefQ&s=10",
                     "info" : {
                         "alias" : "James Proudstar",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Booboo Stewart",
+                        "bio" : "A mutant from the future, his senses help the X-Men escape from the Sentinels and will always go down fighting.",
                         "powers" : ["Hightened Senses", "Strength", "Durability", "Speed", "Agility", "Dual Knife Proficient"],
                         "movies/tv" : ["X-Men Days of Future Past"]
                     }
@@ -654,10 +654,21 @@
                     "image" : "https://static.wikia.nocookie.net/xmenmovies/images/d/da/XMDOFP_Blink_Character_Poster.jpg/revision/latest?cb=20140624193859",
                     "info" : {
                         "alias" : "Clarice Fong",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Fan Bingbing",
+                        "bio" : "A mutant from the future, she uses her portals to help the X-Men get across the battlefield and will always use her portals to change the outcome of the battle.",
                         "powers" : ["Portal Teleportation", "Portal Creation"],
                         "movies/tv" : ["X-Men Days of Future Past"]
+                    }
+                },
+                {
+                    "name" : "Sunspot",
+                    "image" : "https://static0.cbrimages.com/wordpress/wp-content/uploads/2024/01/sunspot-in-xmdofp.jpg",
+                    "info" : {
+                        "actor" : "Adam Canto",
+                        "alias" : "Roberto de Costa",
+                        "bio" : "A mutant from the future, his power to draw energy from the sun makes him more powerful the more energy he absorbs",
+                        "movies/tv" : ["X-Men Days of Future Past"],
+                        "powers" : ["Sun Absorption", "Heat Blasts", "Flight", "strength"]
                     }
                 },
                 {
@@ -665,8 +676,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/1e/Quicksilver_Infobox.jpg/revision/latest/thumbnail/width/360/height/450?cb=20241211144208",
                     "info" : {
                         "alias" : "Pietro Maximoff",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Aaron Taylor-Johnson",
+                        "bio" : "The Twin brother of Wanda Maximoff, he dies protecting Clint from Ultron's attack. Although he may be dead, another version of him could be alive out there, one that can help save Wanda from Doom.",
                         "powers" : ["Super Speed", "Super Reflexes"],
                         "movies/tv" : ["Avengers Age of Ultron", "X-Men Days of Future Past", "X-Men Apocalypse", "X-Men Dark Phoenix"]
                     }
@@ -683,8 +694,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUr9E7ZFNqT5HtVLINzKBtTdJWL5rD3ugGjfcB_OmPFQ&s",
                     "info" : {
                         "alias" : "Kamala Khan",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Iman Vellani",
+                        "bio" : "Kamala is a massive fan girl. Obsessing over the Avengers, Captain Marvel specifically, she wanted to forever be a hero, but when her grandmother sends her a family heirloom, it activates genomes insider her that makes Kamala's dream come true. Kamala learns that her family come from the Noor dimension, a dimension of light, however, they are trapped in our world. Kamala wants to help them but if they open the portal to the Noor dimension, all of the earth would be consumed by the light from that dimension, which would then harden and destroy the world. Kamala stops them but Damage Controll tries killing her but begins to expose the corruption in the orginization. Months after that, Kamala gets her powers entangled with Carol and Monica and they work together to stop Darr Benn. After the events of this encounter, Kamala goes to build her own team of heroes, her own Young Avengers.",
                         "powers" : ["Hard Light Constructs", "Morphing", "Elongation", "Accelerated Healing", "Bioluminescence", "Noor Energy Manipulation"],
                         "movies/tv" : ["Ms. Marvel", "The Marvels", "Avengers Doomsday"]
                     }
@@ -694,8 +705,8 @@
                     "image" : "https://static.wikia.nocookie.net/superhero-films/images/d/d6/W8p79um9.png/revision/latest?cb=20231019232348",
                     "info" : {
                         "alias" : "Cassie Lang",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Kathryn Newton",
+                        "bio" : "The Daughter of Ant-Man, after the blip, she wanted to get closer to her dad. However, she accidentally opens the portal to the quantum realm and accidentally ignites the conflict of Kang the Conquer. She is used as leverage by Kang to force Scott to help him but Scott saves her and together, they stop Kang. Cassie is recruited by Kate Bishop and Kamala for the Young Avengers and Cassie will fight the same way her dad fought for her.",
                         "powers" : ["Shrinking/Growing", "Pym Particles"],
                         "movies/tv" : ["Ant-Man", "Ant-Man and the Wasp", "Avengers Endgame", "Ant-Man and the Wasp Quantamania", "Avengers Doomsday"]
                     }
@@ -705,8 +716,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d9/Kate_Bishop_Infobox.jpg/revision/latest?cb=20240222150059",
                     "info" : {
                         "alias" : "Kate Bishop",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Hailee Steinfeld",
+                        "bio" : "Kate was living in New York when the Chitari invaded and killed her father. They would have killed her if it wasn't for Clint Barton. Clint saved her life and ever since then, Kate, in order to feel strong, drove herself through the same training that he did and is now on par with Clint in regards to archery. Years later, Kate, in a bet, accidentally destroyed a bell tower. Her mother said that Kate grew up rich and wild, which is a bad combination, in order for her to start gaining a sense of responsiblity, Kate's mom completely takes over her life. However, during a christmas party, Kate witnessed a black market auction and see that her mom's fiance, Jack, was bidding in it. When she is there, it is shot up and attacked by the Red Tracksuits, a front for the Kingpin. Kate dawns the Ronin outfit and fights against them, which unfortuanetly brings the Kingpin after her. Kate meets Clint who is trying to help her and Clint takes her under his wing to train to defend herself and continue this life. Its revealed that Kate's mom works for the Kingpin and Kate fights against him after her mom cancels all ties with him. Kate arrests her mother and works with Clint to take down the tracksuits once and for all. Kate goes home with Clint who welcomes her into his family and formally gives her the title of Hawkeye. Year later, Kamala shows up and recruits Kate for the Young Avengers.",
                         "powers" : ["Archer", "Hand-to-Hand Combat", "Tactician"],
                         "movies/tv" : ["Hawkeye", "The Marvels", "Avengers Doomsday"]
                     }
@@ -718,8 +729,8 @@
                     "image" : "https://static.wikia.nocookie.net/heroes-and-villain/images/e/e9/Wiccan_%28Marvel%29.jpg/revision/latest?cb=20241110175500",
                     "info" : {
                         "alias" : "Billy Maximoff",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Joe Locke",
+                        "bio" : "The son of Wanda Maximoff, Billy survives Wanda's hex closing by going into the body of a dead teen named William Kaplan. Billy lives as William, looking for his brother, Tommy. He learns that Agatha is alive and breaks Wanda hex on her and asks Agatha to take him to the Witches Road. Agatha at first, doesn't agree and tries to leave him behind but later sees her own son inside him, hoping that someway, this is her son, not Wanda's, however, she helps him get access to the witches road. Billy traverses the road with Agatha and her newly formed Coven of witches until Agatha kills one of them and Billy tries to kill Agatha, revealing to everyone that he is the son of the Scarlet Witch, a being who every witch fears. Agatha tells Billy that someone has been following them, that someone is Lady Death, a being who believes that Billy cheated death and wants to bring him to the afterlife, however, Agatha sacrfices her life, tells Billy how to find Tommy, and takes the twins place instead, letting Billy and Tommy live instead. Billy begins to recover from the experience where he realizes that everything the road threw at him all came from his bedroom. Agatha's ghost shows up and reveals that the road doesn't exist, Billy created it unintentionally using his Chaos magic, a power he didn't know he had. Everyone who died helping Billy were now all on his hands, that why Death left them alone, all those souls took Billy and Tommy's place. Agatha promises to teach Billy how to control this power since now everyone in the multiverse will be going after him. A year later, Billy and Tommy reunite and save their dad, Vision, from death and together, they start searching for Wanda.",
                         "powers" : ["Chaos Magic", "Reality Altercation", "Possession"],
                         "movies/tv" : ["WandaVision", "Doctor Strange and the Multiverse of Madness" ,"Agatha All Along", "VisionQuest"]
                     }
@@ -729,8 +740,8 @@
                     "image" : "https://static.wikia.nocookie.net/p__/images/f/fb/Speed-VisionQuest.png/revision/latest?cb=20261117221025&path-prefix=protagonist",
                     "info" : {
                         "alias" : "Tommy Maximoff",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Ruaridh Mollica",
+                        "bio" : "Tommy is Billy's twin brother and Wanda's other son. Tommy survived when Billy placed his soul in a dead person body however, Thomas Shephard wasn't fully dead so the two merged together and are now living a conjoined life. Thomas never had a family so he quickly accepts being Tommy but is scared of trying to form those connections. Tommy is kidnapped by the Paladin when he tries using Tommy to lure out the Vision for a contract. Vision rescues him but Tommy isn't able to accept the fact that he is Vision's son and refuses to trust him. Vision confronts Tommy about his past and together, they accept each other as father and son and they go off to find who hired the Paladin and why. Throughout their journey together, Tommy introduces Vision to his girlfriend and his life and Vision promises to look after the 2 and make sure that they are safe. However, Jocasta, an evil synthezoid, attacks Tommy's girlfriend and she gets critically injured. Tommy pleads to Vision to save her life but is struggling to save it. Vision makes a deal with the Paladin, if they save Tommy's girlfriends life, then he will surrender himself to whoever hired Paladin. They save Tommy's girlfriend and Tommy learns about his origin, his life in Westview. It was in that moment where Tommy reaches out to Billy and the 2 work together to save their dad from the client and Jocasta and now, they live together. Tommy finally found the family he has been searching for and now look for Wanda to restore this broken family.",
                         "powers" : ["Speed", "Phasing", "Molecular Destabilation"],
                         "movies/tv" : ["WandaVision", "Doctor Strange and the Multiverse of Madness", "VisionQuest"]
                     }
@@ -740,8 +751,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/f/fd/Eli_Bradley_Headshot.png/revision/latest?cb=20210423141633",
                     "info" : {
                         "alias" : "Eli Bradely",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Elijah Richardson",
+                        "bio" : "Eli is the grandson of Elijah Bradely, a supersolider who fought in the korean war. who was unfortunately arrested and thrown away behind bars and experimented on. Eli grew to distrust the US government because of it and only started gaining trust through Sam Wilson who honored his gradad's legacy. In the comics, Eli is the hero Patriot, a Young Avenger who uses a temporary drug before gaining real super solider serum and a member of the Young Avengers.",
                         "powers" : ["Temporary Super Solider Serum", "Shield"],
                         "movies/tv" : ["Falcon and Winter Solider"]
                     }
@@ -751,8 +762,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/1/12/Ironheart_Armor-_Mark_V.png/revision/latest?cb=20250702181022",
                     "info" : {
                         "alias" : "Riri Williams",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Dominique Thorne",
+                        "bio" : "Riri is a young child prodigy. She has often been compared to a young Tony Stark. When Riri was young, her father and best friend were shot and killed in a gang shoot out which left Riri scarred. After building a sonar device that the US government turned into a vibranium detector, she accidentally ignited conflicts between Namor and the surface world. The Wakandans saved Riri and she worked with them to help stop Namor's war. She created her own Iron Man suit but was forced to give it up, but that didn't stop her. A year later, she is kicked out of MIT for helping other students cheat and because of her own arrogance, steals the Iron Heart suit. She returns back to her home where she needs money for the parts for her suit. She gets recruited by the Hood, a mysterious Robin Hood character, who takes advantage of Riri's arrogance to help him get revenge on the people who wronged him in his life. Riri realizes this ploy when he tries to kill her but she develops a suit that harnesses the magic that the Hood uses and faces off against him. She is last seen making a deal with Mephisto who claims he can help her become great. We don't know where Riri is but we do know who is most likely playing her the same way the Hood played Riri, possibly building up to a bigger story involving Mephisto.",
                         "powers" : ["Iron Man Suit", "Magic fused Tech", "Super Intelligence"],
                         "movies/tv" : ["Black Panther Wakanda Forever", "Iron Heart"]
                     }
@@ -762,10 +773,21 @@
                     "image" : "https://i.redd.it/4curwlk53qqa1.png",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Xochitil Gomez",
+                        "bio" : "Born from an alternate universe, America has no other version of herself inside the multiverse. She is unique because she can open up portals to other universes. When Wanda started targetting her for her power, she runs into the main 616 universe after escaping from a variant of Doctor Strange who attempted to steal her power. Its revealed there that she is afraid of her power, since its that power that got her mothers killed. America hides in Komma Taj with Doctor Strange when the Scarlet Witch attacks and right as she starts absorbing America's power, she opens up a portal and sends her and Strange to another universe where they meet the Illumanti, who plan on killing America. Strange saves her while the Illumanti are getting brutally killed by Wanda when suddenly, Wanda takes America. Strange manages to save America and helps her both control and accept her power, that in turn let her reach out to Wanda and save her from the Darkhold's Corruption. America then after helping Strange is learning the same magic that he has, with her finally finding a place she can call home.",
                         "powers" : ["Multiverse Portal Manipulation", "Strength", "Multiverse Travel"],
                         "movies/tv" : ["Doctor Strange and the Multiverse of Madness"]
+                    }
+                },
+                {
+                    "name" : "White Tiger",
+                    "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpBwbqZFiuFTM4ILzO0hp-DIM9E46TncLyESvico-UKYnZ2baeFKmdG1w&s=10",
+                    "info" : {
+                        "actor" : "Angela Del Toro",
+                        "alias" : "Ava Ayala",
+                        "bio" : "After her father, the first White Tiger, is brutally killed by Kingpin loyal cops, Ava works with Daredevil to defeat the Kingpin. In the comics, the amulet she posses gives her access to the powers of a spiritual tiger that enhances her physical abilities significantly",
+                        "movies/tv" : ["Daredevil Born Again"],
+                        "powers" : ["White Tiger amulet", "Speed", "Strength", "Claws"]
                     }
                 }
             ]
@@ -782,7 +804,7 @@
                     "info" : {
                         "alias" : "Wade Wilson",
                         "actor" : "Ryan Reynolds",
-                        "bio" : "",
+                        "bio" : "The Merc with a mouth. After using Cable's time machine to travel between universes, he tries to audition for the Avengers because HE needs it, but is turned down because in order to be a hero, you have to go the extra mile to find your purpose. This sends Wade into a depression, his wife leaves him, he is jobless, done with being Deadpool, and selling Kia's which is the sad mans car. However, during Wade's birthday, the TVA kidnapp him and tell him that he has a higher purpose, being an Avenger. According to the TVA, his universes anchor being died because Wolverine is dead (WHAT!!!!!!!!), so, Deadpool needs to save pretty boy Logan and recruit him from another universe. However, all the cool versions of him like the Calverine, the one where he fights the Hulk, the age of Apocalpyse, none of them want anything to do with Wade. So, Wade travels to a different universe and finds one that is wasted out of his mind. Deadpool 'recruits him'. However, you can't just replace an anchor being, so the TVA prunes Wade and this sadboy Logan. Wade and Logan fight and Wade tells Logan that he is the only hope he has to saving his universe and promises him that the TVA has something that can save his. Logan agrees but before they get started, they are captured by Cassandra Nova, who uses mind finger tricks to inform Wade that he is a nobody, a joke. Logan and Wade escape but they duke it out again in the Honda Odyssey, a car built for special needs like absouletly going at it at each other. Wade and Logan are taken in by a resistance of people fighitng against Nova and together, they work to escape the void. After escaping the void, the only way that the Universe can be saved is if someone does a heroic sacrifice. Wade finally found his calling. Wade and Logan save the universe from tearing apart and destroy Nova and in the end, Wade finally mattered, Logan respects him, and the TVA will call on Wade when he is needed. Wade now waits for the day to cry in Thor's arms",
                         "powers" : ["Swordsman", "Marksmen", "Healing", "4th Wall Perception"],
                         "movies/tv" : ["X-Men Origins Wolverine", "Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
                     }
@@ -793,7 +815,7 @@
                     "info" : {
                         "alias" : "James Logan Howlett",
                         "actor" : "Hugh Jackman",
-                        "bio" : "",
+                        "bio" : "A Wolverine lost without a purpose. Logan abadoned his family, the X-Men, and weren't there when they needed him the most and they ended up dead becasue of it. Logan meets Wade who needs the man but Logan believes he is not the hero that everyone says he is. It wasn't until he sees his others counterpart daughter, X-23/Laura. She reminds him that he has always been the wrong guy, but he is the heart of the X-Men, he is the X-Man, and he matters to everyone else even if he himself believes he doesn't matter. Now, Logan found his heroic calling, found his spirit. Logan helped saved Wade's universe and reunited with the daughter of that universe and now, he and Wade will answer a higher calling to save the Multiverse.",
                         "powers" : ["Adamantium Skeleton"," Heighten Senses", "Metal Claws", "Longevity", "Healing Factor"],
                         "movies/tv" : ["X-Men", "X2", "X-Men The Last Stand", "X-Men Origins Wolverine", "X-Men Days of Future Past", "X-Men First Class", "X-Men Apocalypse", "Logan", "Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
                     }
@@ -803,8 +825,8 @@
                     "image" : "https://upload.wikimedia.org/wikipedia/en/0/06/Dafne_Keen_as_X-23_-_Deadpool_and_Wolverine.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail_unscaled",
                     "info" : {
                         "alias" : "Laura Kinney",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Dafne Keen",
+                        "bio" : "The daugher/clone of the Wolverine, she was born a weapon but found freeom when Logan sacrificed himself for her and the last mutant kids to escape and survive. Laura was then abducted by the TVA and sent into the void. she reunited with Logan, her father, and worked with him and Deadpool to save their universe while finally being the hero her dad believed she can be.",
                         "powers" : ["Healing Factor", "Hightened Senses", "Agility", "Super Reflexes", "Adamantium Skeleton", "Metal Claws"],
                         "movies/tv" : ["Logan", "Deadpool and Wolverine"]
                     }
@@ -814,8 +836,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/cd/Negasonic_Teenage_Warhead.png/revision/latest?cb=20240813155025",
                     "info" : {
                         "alias" : "Ellie Phimister",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Brianna Hildebrand",
+                        "bio" : "An X-Men, she often works with Deadpool in rediculous situations. She puts up with Wade's BS and is a trusted ally of Deadpool",
                         "powers" : ["Missle", "Detonation", "Explosion"],
                         "movies/tv" : ["Deadpool", "Deadpool 2", "Deadpool and Wolverine"]
                     }
@@ -825,8 +847,8 @@
                     "image" : "https://static.wikia.nocookie.net/ultimate-marvel-cinematic-universe/images/f/f4/Screenshot_20191220-123829.jpg/revision/latest?cb=20191220173936",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Shioli Kutsuna",
+                        "bio" : "Negasonic Teenage Warhead girlfriend, she may look friendly but she is fierce and deadily, never underestimate against her",
                         "powers" : ["Electrokinesis", "Tech Savvy", "Martial Artist", "Acrobatics", "Blade Proficient"],
                         "movies/tv" : ["Deadpool 2", "Deadpool and Wolverine"]
                     }
@@ -836,8 +858,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/22/Blade_-_Universe_Defender_Blade_Infobox.png/revision/latest?cb=20240805142814",
                     "info" : {
                         "alias" : "Eric Brooks",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Wesely Snipes",
+                        "bio" : "A half vampire hunter, he was picked up by the TVA after they claimed his universe is dying and before he got the chance to save it, was sent into the void. Blade worked with Deadpool and Wolverine to get the heroic ending he always believed he deserved since there is only 1 Blade and there is ever going to be 1 Blade.",
                         "powers" : ["strength", "Speed", "reflexes", "Heighten Senses", "Healing"],
                         "movies/tv" : ["Deadpool and Wolverine"]
                     }
@@ -847,8 +869,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/88/Elektra_-_Forgotten_Elektra_Infobox.png/revision/latest?cb=20240806014530",
                     "info" : {
                         "alias" : "Elektra Natchios",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Jennifer Garner",
+                        "bio" : "After being saved by Daredevil, she was picked up by the TVA and like Blade, couldn't save her universe from destruction. She works with Deadpool and Wolverine to escape the void and she fights to save other universes.",
                         "powers" : ["Strength", "Durable", "Endurance", "Speed", "Stamina", "Hand-to-Hand Combat"],
                         "movies/tv" : ["Daredevil", "The Defenders", "Deadpool and Wolverine"]
                     }
@@ -867,7 +889,7 @@
                     "info" : {
                         "alias" : "Matt Murdock",
                         "actor" : "Charlie Cox",
-                        "bio" : "",
+                        "bio" : "After witnessing his best friend, Foggy, shot and killed by Bullseye, he goes into a depression. He hangs up the mask and focuses only on law. It wasn't until Kingpin rose to the spot of mayor that Murdock believed that Fisk is playing a different game. When the serial killer Muse starts killing, Murdock takes on the role of Daredevil again but that plays straight into Kingpin's plan of hunting all vigilante so that way no one messes with his criminal empire. While being on the run, Daredevil, in order to be Kingpin, unmasks himself to the world and that in turn defeats the Kingpin in court. Murdock is arrested but Kingpin is now out of power while the citizens of Hell's Kitchen work to get Murdock out of jail.",
                         "powers" : ["Enhanced Senses", "Acrobat", "Lawyer", "Martial Artist"],
                         "movies/tv" : ["Daredevil", "Iron Fist", "Luke Cage", "Jessica Jones", "The Defenders", "The Punisher", "Spider-Man No Way Home", "She-Hulk", "Daredevil Born Again"]
                     }
@@ -877,8 +899,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/e/e7/Iron_Fist_%28S2%29.jpg/revision/latest?cb=20240308171726",
                     "info" : {
                         "alias" : "Danny Rand",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Finn Jones",
+                        "bio" : "After the Kingpin rose to power, Danny worked in the shadows to fight against him while Daredevil and Jessica Jones took front and center against him. Danny got his powers after surviving a plane crash and is taught by the people of Tao Lao to harness the power of the Iron Fist, the ability to manipulate one's chi for martial arts",
                         "powers" : ["Chi Manipulation", "Martial Artist", "The Iron Fist"],
                         "movies/tv" : ["Iron Fist", "Luke Cage", "Daredevil", "Jessica Jones", "The Defenders"]
                     }
@@ -888,8 +910,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/8/8a/Jessica_Jones_Infobox.png/revision/latest?cb=20260506204207",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Krysten Ritter",
+                        "bio" : "After Kingpin targetted her daughter, Jessica works with Daredevil to stop the Kingpin and remove him from power. She was there when Daredevil turned himself in and she promises to get him out by any means neccessary.",
                         "powers" : ["Super Strength", "Durability", "Healing"],
                         "movies/tv" : ["Jessica Jones", "Daredevil", "Iron Fist", "Luke Cage", "The Defenders", "Daredevil Born Again"]
                     }
@@ -899,8 +921,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ3FAugYZw2ViLP5bmFS6-bgzsFwJrNQoKpqglbV3R5Q&s=10",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Mike Colter",
+                        "bio" : "Now married to Jessica Jones, he and her now have a child and he will do whatever it takes to defend that child from any threat that his powers may bring.",
                         "powers" : ["Unbreakable Skin", "Strength"],
                         "movies/tv" : ["Luke Cage", "Jessica Jones", "Daredevil", "Iron Fist", "The Defenders", "Daredevil Born Again"]
                     }
@@ -910,8 +932,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlkNdl4x0dgcjFTMnLW14aXqQei2-fD1hqvrNppDrppTw2MNZEF2BXkX4&s=10",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Simone Missick",
+                        "bio" : "A cop with a cybernetic arm, she has a strng sense of morals and works with Luke Cage and Iron Fist often whenever they need help from the police resources.",
                         "powers" : ["Cybernetic Arm", "Hand-to-Hand Combat", "Detective"],
                         "movies/tv" : ["Luke Cage", "Iron Fist", "The Defenders"]
                     }
@@ -921,8 +943,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/70/Colleen_Wing.jpg/revision/latest?cb=20170306022333",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Jessica Henwick",
+                        "bio" : "The successor to the Iron Fist, she works with Danny and Misty Knight to fight against crime and helps Daredevil from the shadows. ",
                         "powers" : ["Chi Manipulation", "Iron Fist", "Swordsman"],
                         "movies/tv" : ["Iron Fist", "The Defenders"]
                     }
@@ -932,8 +954,8 @@
                     "image" : "https://static.wikia.nocookie.net/mcu-spiderman/images/5/50/Punisher.PNG/revision/latest?cb=20260730114318",
                     "info" : {
                         "alias" : "Frank Castle",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Jon Bernthal",
+                        "bio" : "After seeing how instead of inciting fear in criminals, the cops started becoming him, Punisher returns to clean all corruption from the NYPD, but that labels him a maniac. Spider-Man saved him when he was surrounded but can never live that down. When Peter when to Frank for help, Frank tried killing Jean but ended up getting mind controlled, however, that exposes Damage Control for the orginzation that they are. Frank tries killing Jean again but accidentally shoots Peter instead and he rushed to the hospital to save Peter's life and eventually gains the respect of New York's number 1 hero.",
                         "powers" : ["Marksman", "Hand-to-Hand Combat", "Explosive Expert", "Durable"],
                         "movies/tv" : ["Daredevil", "The Punisher", "Daredevil Born Again", "Punisher One Last Kill", "Spider-Man Brand New Day"]
                     }
@@ -951,7 +973,7 @@
                     "info" : {
                         "alias" : "Loki Odison",
                         "actor" : "Tom Hiddelston",
-                        "bio" : "",
+                        "bio" : "After escaping with the Tesseract, Loki is immideately arrested by the TVA. Instead of being pruned, he is instead offered a job hunting down a variant of his, Sylvie. Loki instead falls in love with Sylvie and did the impossible, they caused a branch to form in a moment of time where branches shouldn't form, in times of genocidal destruction like Pompei or the Atom Bomb. Loki then meets other variants of himself who basically tell him that every version of him never wins, that they all fall from their greatness. Loki and Sylvie go to face off against He Who Remains at the end of time and its revealed that everyones lives have been controlled from the start. No one has free will because there is a variant out there so evil that the Multiverse could be destroyed if he exists, however, Sylvie kills him and causes Loki to develop time powers. Loki hunts Sylvie while the Multiverse begins to not only form but also branch out of control. In order to stop the multiverse from collapsing, he takes a throne, becomes the god of Stories, and holds together the multiverse.",
                         "powers" : ["Asgaurdian Magic", "god of Stories", "Time Manipulation"],
                         "movies/tv" : ["Thor", "Avengers", "Thor the Dark World", "Thor Ragnarok", "Avengers Infinity War", "Avengers Endgame", "Loki", "Avengers Doomsday"]
                     }
@@ -963,8 +985,8 @@
                     "image" : "https://m.media-amazon.com/images/I/81vWIFCXYIL._AC_UF894,1000_QL80_.jpg",
                     "info" : {
                         "alias" : "Loki Odison",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Sophia Di Martino",
+                        "bio" : "Sylvie is a variant of Loki who for her entire life, wants to have free will. After she killed He Who Remains, she inadvertly started the destruction of the multiverse. All she wanted was to be free but she ends up destroying everything. It was Loki's sacrifice to hold onto the multiverse that saves them and sylvie promises to look after Loki so that one day, they can be free together.",
                         "powers" : ["Asgaurdian Magic", "Illusions"],
                         "movies/tv" : ["Loki"]
                     }
@@ -975,7 +997,7 @@
                     "info" : {
                         "alias" : null,
                         "actor" : "Owen Wilson",
-                        "bio" : "",
+                        "bio" : "An agent of the TVA, he believed that he was created there but he is in fact a variant of a father who has 2 sons that were erased. When Loki became the god of stories, he got his life back but now is back in the TVA to make sure Loki's sacrifice was worth it.",
                         "powers" : ["Tempural Pad", "Time Travel", "Prune Sticks"],
                         "movies/tv" : ["Loki", "Avengers Endgame"]
                     }
@@ -985,8 +1007,8 @@
                     "image" : "https://thedirect.s3.amazonaws.com/media/photos/Hunter_B_15.jpg",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Wunmi Mosaku",
+                        "bio" : "From footsoldier to head of the TVA, she works with Loki to get rid of the corruption in the orginzation and make sure that all timelines are preserved, not destroyed. She recruits Deadpool and Wolverine for a higher calling that will hopefully advert the oncoming Doomsday.",
                         "powers": ["Tempural Pad", "Time Travel", "Prune Sticks"],
                         "movies/tv" : ["Loki", "Deadpool and Wolverine"]
                     }
@@ -996,8 +1018,8 @@
                     "image" : "https://pbs.twimg.com/media/E4bBn75WYAI2ito?format=jpg&name=large",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Eugene Cordero",
+                        "bio" : "A analytic for the TVA, he works with Mobius and Loki to hunt Sylvie, then later works to prevent the multiverse from collapsing into each other. The first one to spot the oncoming Doomsday, he is working with Mobius to stop Doom from whatever his plans may be.",
                         "powers" : ["Tempural Pad", "Time Travel", "Prune Sticks"],
                         "movies/tv" : ["Loki", "Avengers Endgame"]
                     }
@@ -1007,8 +1029,8 @@
                     "image" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4H97HVp-8oJ7Pq6PPh-daC7R0Es8kXSSQiDKV_At2Q&s=10",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Ke Huy Quan",
+                        "bio" : "The inventor for the TVA, he develops all the time technology and multiversal travel and he works to make sure everyone is equipped and safe for whatever their missions may be.",
                         "powers" : ["Tempural Pad", "Time Travel", "Intelligence"],
                         "movies/tv" : ["Loki", "Avengers Endgame"]
                     }
@@ -1026,7 +1048,7 @@
                     "info" : {
                         "alias" : "Victor Von Doom",
                         "actor" : "Robert Downey Jr.",
-                        "bio" : "",
+                        "bio" : "We don't know much about Doom other than he was kind and caring, but he lost everything, so now, he vows revenge by destroying the entire multivese and rebuilding it.",
                         "powers" : ["Super Intelligence", "Socery", "Dark Magic", "Armor", "Power Absorption", "God Emperor"],
                         "movies/tv" : ["Fantastic Four First Steps", "Avengers Endgame", "Spider-Man Brand New Day", "VisionQuest", "Avengers Doomsday"]
                     }
@@ -1038,8 +1060,8 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/c/c4/Samuel_Sterns_Infobox.jpg/revision/latest?cb=20250304023043",
                     "info" : {
                         "alias" : "Samuel Sterns",
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "Tim Blake Nelson",
+                        "bio" : "After being hit by gamma radiation, instead of a monster growing, his brain grew. He became the Leader and vowed revenge against Ross for his condition. Ross vowed revenge and revenge he got. Ross became the Red Hulk and the leader warns Sam that something else is coming, something far more deadly.",
                         "powers" : ["Super Intelligence", "Precognition"],
                         "movies/tv" : ["Incredible Hulk", "Captain America Brave New World"]
                     }
@@ -1050,7 +1072,7 @@
                     "info" : {
                         "alias" : "Thaddeus E. 'Thunderbolt' Ross",
                         "actor" : "Harrison Ford",
-                        "bio" : "",
+                        "bio" : "Ross didn't become a Hulk by choice, the Leader turned him into one and from there, created a monster that Ross hates. Wilson managed to save Ross but not before the Monster destroyed him and his reputation.",
                         "powers" : ["Gamma Radiation", "Monster", "Strength", "Muscle Growth", "Durable", "Rampage"],
                         "movies/tv" : ["Incredible Hulk", "Captain America Civil War", "Avengers Infinity War", "Avengers Endgame", "Captain America Brave New World"]
                     }
@@ -1060,13 +1082,32 @@
                     "image" : "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/6/6a/Ultron_Infobox.jpg/revision/latest?cb=20261116120014",
                     "info" : {
                         "alias" : null,
-                        "actor" : "",
-                        "bio" : "",
+                        "actor" : "James Spader",
+                        "bio" : "Ultron lived inside Vision's head for many months until he broke free and fell in love with Jocasta. Jocasta died in Ultron's arms and Ultron then vowed to destroy all of humanity but in the end, decided to spare them and now he works to rebuild Jocasta, the one thing he truly ever loved.",
                         "powers" : ["Technopath", "Strength", "Energy Blasts", "Strength"],
                         "movies/tv" : ["Avengers Age of Ultron", "VisionQuest"]
                     }
                 }
             ]
+        }
+    },
+    {
+        "name" : "Other",
+        "members" : {
+            "confirmed" : [
+                {
+                    "name" : "Peggy Carter",
+                    "image" : "https://i.ebayimg.com/images/g/7toAAOSwhilbYdJD/s-l1200.jpg",
+                    "info" : {
+                        "alias" : null,
+                        "actor" : "Hayley Atwell",
+                        "bio" : "After reuniting with Steve Rogers, she and Steve get married and fall in love and bore a child but now Steve must go off to save the multiverse, leaving Peggy behind to protect their son",
+                        "movies/tv" : ["Captain America", "Agent Carter", "Captain America The Winter Soldier", "Avengers Age of Ultron", "Captain America Civil War", "Avengers Endgame"],
+                        "powers" : ["Espionage", "Marksman"]
+                    }
+                }
+            ],
+            "unconfirmed" : null
         }
     }
 
